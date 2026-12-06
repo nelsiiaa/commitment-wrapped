@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Зобов’язання Wrapped: Україна у війні</title>
+<meta name="description" content="Чи зникають довгострокові зобов’язання, чи змінюють форму? Історія про роботу, стосунки, хобі й громадське життя в Україні під час війни порівняно з Європою.">
+<style>
+  :root { --ink:#fff; --muted:rgba(255,255,255,.78); }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  html,body { height:100%; background:#111; font-family: "Inter", "Helvetica Neue", Arial, sans-serif; color:var(--ink); overflow:hidden; }
+  .stage { position:fixed; inset:0; display:flex; align-items:center; justify-content:center; }
+  .deck { position:relative; width:min(100vw, 460px); height:min(100dvh, 860px); overflow:hidden; border-radius:0; }
+  @media (min-width:600px){ .deck{ border-radius:24px; box-shadow:0 20px 60px rgba(0,0,0,.5);} }
+  .card { position:absolute; inset:0; padding:76px 28px 40px; display:flex; flex-direction:column; justify-content:center;
+          opacity:0; transform:scale(.97); transition:opacity .45s ease, transform .45s ease; pointer-events:none; overflow:hidden; }
+  .card.on { opacity:1; transform:none; pointer-events:auto; }
+  .card .blob { position:absolute; border-radius:50%; filter:blur(2px); opacity:.35; z-index:0; }
+  .card > *:not(.blob) { position:relative; z-index:1; }
+  .kicker { font-size:13px; letter-spacing:.14em; text-transform:uppercase; font-weight:700; color:var(--muted); margin-bottom:14px; }
+  h1 { font-size:40px; line-height:1.05; font-weight:800; letter-spacing:-.02em; }
+  h2 { font-size:28px; line-height:1.15; font-weight:800; letter-spacing:-.01em; }
+  .big { font-size:min(26vw,118px); line-height:.95; font-weight:900; letter-spacing:-.04em; margin:8px 0 14px; font-variant-numeric:tabular-nums; }
+  .big small { font-size:.4em; letter-spacing:-.01em; }
+  p.lead { font-size:19px; line-height:1.4; font-weight:500; }
+  p.sub { font-size:14px; line-height:1.45; color:var(--muted); margin-top:16px; }
+  .src { margin-top:22px; font-size:11px; color:var(--muted); }
+  .progress { position:absolute; top:14px; left:12px; right:12px; display:flex; gap:4px; z-index:5; }
+  .progress i { flex:1; height:3px; border-radius:2px; background:rgba(255,255,255,.3); overflow:hidden; }
+  .progress i b { display:block; height:100%; width:0; background:#fff; }
+  .progress i.done b { width:100%; }
+  .top { position:absolute; top:26px; left:16px; right:16px; display:flex; justify-content:space-between; align-items:center; z-index:5; font-size:12px; font-weight:700; letter-spacing:.06em; }
+  .top button { background:rgba(0,0,0,.25); color:#fff; border:0; border-radius:999px; padding:6px 12px; font:inherit; cursor:pointer; }
+  .tap { position:absolute; top:60px; bottom:0; width:35%; z-index:4; background:transparent; border:0; cursor:pointer; }
+  .tap.prev { left:0; } .tap.next { right:0; width:65%; }
+  .choices { display:flex; flex-direction:column; gap:10px; margin-top:22px; position:relative; z-index:6; }
+  .choices button { font:inherit; font-size:17px; font-weight:700; padding:14px 18px; border-radius:14px; border:2px solid rgba(255,255,255,.85);
+                    background:transparent; color:#fff; text-align:left; cursor:pointer; }
+  .choices button:hover { background:rgba(255,255,255,.12); }
+  .choices button.right { background:#fff; color:#111; }
+  .choices button.wrong { opacity:.45; }
+  .reveal { margin-top:18px; font-size:16px; line-height:1.45; display:none; }
+  .reveal.show { display:block; }
+  .bars { margin-top:18px; display:flex; flex-direction:column; gap:12px; }
+  .bar { font-size:14px; font-weight:600; }
+  .bar .track { height:26px; border-radius:6px; background:rgba(255,255,255,.18); margin-top:5px; position:relative; }
+  .bar .fill { height:100%; border-radius:6px; background:#fff; width:0; transition:width 1.1s cubic-bezier(.2,.8,.2,1); }
+  .bar .val { position:absolute; right:8px; top:4px; font-size:13px; font-weight:800; mix-blend-mode:difference; }
+  .grid4 { display:grid; grid-template-columns:1fr 1fr; gap:10px; margin-top:18px; }
+  .grid4 div { background:rgba(0,0,0,.22); border-radius:14px; padding:12px; font-size:13px; line-height:1.35; }
+  .grid4 b { display:block; font-size:15px; margin-bottom:4px; }
+  .cta { display:flex; flex-direction:column; gap:10px; margin-top:24px; position:relative; z-index:6; }
+  .cta a, .cta button { font:inherit; font-size:16px; font-weight:800; text-decoration:none; text-align:center; padding:14px; border-radius:999px; cursor:pointer; border:0; }
+  .cta .primary { background:#fff; color:#111; }
+  .cta .ghost { background:transparent; color:#fff; border:2px solid #fff; }
+  .credits { margin-top:18px; font-size:15px; line-height:1.7; font-weight:600; }
+  .hint { position:absolute; bottom:52px; left:0; right:0; text-align:center; font-size:12px; color:var(--muted); z-index:1; animation:pulse 2s infinite; }
+  @keyframes pulse { 50% { opacity:.35; } }
+  .count { font-variant-numeric:tabular-nums; }
+  @media (prefers-reduced-motion: reduce){ .card,.bar .fill{ transition:none; } .hint{ animation:none; } }
+</style>
+</head>
+<body>
+<div class="stage">
+  <div class="deck" id="deck" aria-live="polite">
+    <div class="progress" id="progress"></div>
+    <div class="top"><span>ЗОБОВ’ЯЗАННЯ WRAPPED · UA</span><button id="sound" aria-label="Відкрити стислий виклад дослідження" onclick="location.href='brief.html'">Дослідження ↗</button></div>
+    <button class="tap prev" aria-label="Попередня картка" onclick="go(-1)"></button>
+    <button class="tap next" aria-label="Наступна картка" onclick="go(1)"></button>
+
+    <!-- 0 intro -->
+    <section class="card" data-bg="#1b1b3a">
+      <div class="blob" style="width:340px;height:340px;background:#6a4ce2;top:-80px;right:-120px"></div>
+      <div class="blob" style="width:260px;height:260px;background:#257de0;bottom:-60px;left:-80px"></div>
+      <div class="kicker">2012 → 2026</div>
+      <h1>Легко зайти, легко вийти?</h1>
+      <p class="lead" style="margin-top:18px">З 2022 року українці живуть у повномасштабній війні. Чи перестали вони брати на себе зобов’язання — перед роботою, партнерами, хобі, спільною справою?</p>
+      <p class="sub">Ми порівняли Україну з Європою, щоб побачити, що є спільним трендом, а що — наслідком війни. Натисніть, щоб почати.</p>
+      <div class="hint">натисніть → або пробіл</div>
+    </section>
+
+    <!-- WORK -->
+    <section class="card" data-bg="#0f4a96">
+      <div class="kicker">01 · Робота</div>
+      <h2>Прив’язаність до роботи не зламалася.</h2>
+      <div class="big"><span class="count" data-to="87.8" data-dec="1">0</span><small>%</small></div>
+      <p class="lead">найманих працівників в Україні мали безстроковий контракт у 2023 році — проти 81,7% у 2012-му. У Європі зростання менше: 81,5% → 85,7%.</p>
+      <div class="src">Європейське соціальне дослідження, хвилі 6 і 11 · Частина 1</div>
+    </section>
+
+    <section class="card" data-bg="#1757ac">
+      <div class="kicker">01 · Робота</div>
+      <h2>Ті, хто міг працювати віддалено, інвестували в себе.</h2>
+      <div class="bars">
+        <div class="bar">Україна, віддалені професії: навчання для роботи<div class="track"><div class="fill" data-w="34.7"></div><span class="val">22,8% → 34,7%</span></div></div>
+        <div class="bar">Україна, робота на місці<div class="track"><div class="fill" data-w="14.1"></div><span class="val">13,4% → 14,1%</span></div></div>
+        <div class="bar">Європа, віддалені професії<div class="track"><div class="fill" data-w="58.6"></div><span class="val">58,9% → 58,6%</span></div></div>
+      </div>
+      <p class="sub">Зобов’язання перейшло від роботодавця до власних навичок.</p>
+      <div class="src">ESS, хвилі 6 і 11 · частка тих, хто проходив курс для роботи за останні 12 місяців</div>
+    </section>
+
+    <!-- RELATIONSHIPS -->
+    <section class="card" data-bg="#a8336b">
+      <div class="blob" style="width:300px;height:300px;background:#ee7fac;top:-60px;left:-100px"></div>
+      <div class="kicker">02 · Стосунки</div>
+      <h2>Коли почалася війна, люди одружувалися.</h2>
+      <div class="big"><span class="count" data-to="222890" data-dec="0">0</span></div>
+      <p class="lead">шлюбів у 2022 році — більше, ніж у 2021-му, у перший рік повномасштабного вторгнення. Шлюбних договорів стало менше: з 19 до 7 на 1 000 шлюбів.</p>
+      <div class="src">Мін’юст через Опендатабот · Частина 2</div>
+    </section>
+
+    <section class="card" data-bg="#7d1f4f">
+      <div class="kicker">02 · Стосунки</div>
+      <h2>Вгадайте: скільки розлучень припадало на 100 шлюбів у 2024 році?</h2>
+      <div class="choices" data-answer="2">
+        <button>Близько 40</button>
+        <button>Близько 60</button>
+        <button>Близько 94</button>
+      </div>
+      <div class="reveal">94 — майже один до одного. У 2022 році було лише 41: розлучення відкладали, потім вони досягли піку під тиском затяжної війни, а у 2025-му знизилися до 75.</div>
+      <div class="src">Дані РАЦС і судів · Частина 2</div>
+    </section>
+
+    <section class="card" data-bg="#5b1438">
+      <div class="kicker">02 · Стосунки</div>
+      <h2>Зобов’язання перейшло від дітей до партнера.</h2>
+      <div class="big">−<span class="count" data-to="38" data-dec="0">0</span><small>%</small></div>
+      <p class="lead">народжень, 2021 → 2025, тоді як шлюбів — на 23% менше. Народжуваність приблизно на третину нижча за рекордно низький рівень ЄС.</p>
+      <p class="sub">А онлайн: пошуки слова «гостинг» зросли втричі між 2022 і 2026 роками.</p>
+      <div class="src">Держстат; Євростат; Google Trends · Частина 2</div>
+    </section>
+
+    <!-- HOBBIES -->
+    <section class="card" data-bg="#00785f">
+      <div class="blob" style="width:320px;height:320px;background:#00b894;bottom:-90px;right:-90px"></div>
+      <div class="kicker">03 · Хобі та навчання</div>
+      <h2>Спорту потрібні місце й розклад. Війна забрала і те, і інше.</h2>
+      <div class="bars">
+        <div class="bar">Україна: інтерес до спорту й фітнесу<div class="track"><div class="fill" data-w="33"></div><span class="val">−33%</span></div></div>
+        <div class="bar">Польща (контроль)<div class="track"><div class="fill" data-w="14"></div><span class="val">+14%</span></div></div>
+      </div>
+      <p class="sub">Пошуковий інтерес Google, 2021 → 2025. Комендантська година, тривоги, блекаути й переміщення вдарили по регулярному дозвіллю, прив’язаному до місця, сильніше, ніж європейський тренд.</p>
+      <div class="src">Google Trends, Україна і Польща · Частина 3</div>
+    </section>
+
+    <section class="card" data-bg="#005c49">
+      <div class="kicker">03 · Хобі та навчання</div>
+      <h2>Починали менше. Завершували більше.</h2>
+      <div class="big"><span class="count" data-to="30" data-dec="0">0</span><small>%</small></div>
+      <p class="lead">безкоштовних онлайн-курсів на Prometheus завершували наприкінці 2023 року — проти близько 16% до вторгнення.</p>
+      <p class="sub">Частка тих, хто читає щодня, теж подвоїлася: 8% (2020) → 17% (2023). Вижили «портативні» зобов’язання у власному темпі.</p>
+      <div class="src">Prometheus через DOU; Український інститут книги · Частина 3</div>
+    </section>
+
+    <!-- CIVIC -->
+    <section class="card" data-bg="#b4500f">
+      <div class="blob" style="width:320px;height:320px;background:#f2a600;top:-80px;right:-110px"></div>
+      <div class="kicker">04 · Громадське життя</div>
+      <h2>Вгадайте: волонтерство в Україні зросло більше чи менше, ніж у Європі?</h2>
+      <div class="choices" data-answer="0">
+        <button>Набагато більше</button>
+        <button>Приблизно так само</button>
+        <button>Менше</button>
+      </div>
+      <div class="reveal">Набагато більше: 6,4% → 16,5% за два роки (січень–лютий 2022 → 2024), тоді як Європа лишилася на рівні близько 23%. Це +9,3 відсоткового пункту понад європейський тренд.</div>
+      <div class="src">Європейське соціальне дослідження, хвилі 10 і 11 · Частина 4</div>
+    </section>
+
+    <section class="card" data-bg="#8a3b0b">
+      <div class="kicker">04 · Громадське життя</div>
+      <h2>Партії втратили своїх людей.</h2>
+      <div class="big"><span class="count" data-to="10.2" data-dec="1">0</span><small>%</small></div>
+      <p class="lead">українців відчували близькість до якоїсь партії у 2024 році. У 2012-му — 42%. У Європі — близько 46%, без змін.</p>
+      <p class="sub">Натомість петиції зросли з 3,1% до 11,1%, а 1,8 мільйона людей донатять на особисті «банки».</p>
+      <div class="src">ESS, хвилі 6, 10, 11; Опендатабот · Частина 4</div>
+    </section>
+
+    <section class="card" data-bg="#5e2a08">
+      <div class="kicker">04 · Громадське життя</div>
+      <h2>Сплеск згасає.</h2>
+      <div class="bars">
+        <div class="bar">Донатили або волонтерили, 2023–24<div class="track"><div class="fill" data-w="82"></div><span class="val">80–85%</span></div></div>
+        <div class="bar">Донатили або волонтерили, 2025<div class="track"><div class="fill" data-w="62"></div><span class="val">62%</span></div></div>
+        <div class="bar">Не довіряють фондам, 2025<div class="track"><div class="fill" data-w="52"></div><span class="val">52% (≈30% у 2022)</span></div></div>
+      </div>
+      <p class="sub">Допомога стала особистою: рідні спершу закривають потреби «свого» військового.</p>
+      <div class="src">Фонд Загорія і SOCIS, 2025 · Частина 4</div>
+    </section>
+
+    <!-- SUMMARY -->
+    <section class="card" data-bg="#1b1b3a">
+      <div class="blob" style="width:300px;height:300px;background:#257de0;top:-70px;left:-90px"></div>
+      <div class="blob" style="width:260px;height:260px;background:#f47230;bottom:-70px;right:-80px"></div>
+      <div class="kicker">Ваші 2022–2026, підсумок</div>
+      <h2>Зобов’язання не зникли. Вони змінили форму.</h2>
+      <div class="grid4">
+        <div><b>Робота</b>роботодавець → власні навички</div>
+        <div><b>Стосунки</b>діти → партнер</div>
+        <div><b>Хобі</b>прив’язані до місця → портативні</div>
+        <div><b>Громадське</b>членство → особисті дії</div>
+      </div>
+      <p class="lead" style="margin-top:20px">Не «легко зайти, легко вийти», а <b>швидко зайти й триматися через обставини.</b></p>
+    </section>
+
+    <!-- CREDITS -->
+    <section class="card" data-bg="#111">
+      <div class="kicker">Автори</div>
+      <h2>Легко зайти, легко вийти: довгострокові зобов’язання зникають чи змінюють форму?</h2>
+      <div class="credits">
+        Анастасія Мостова<br>
+        Микола Сухінін<br>
+        Марія Скальська<br>
+        Соломія Полунець
+      </div>
+      <p class="sub">Соціологія, Київська школа економіки, 2026/2027</p>
+      <div class="cta">
+        <a class="primary" href="brief.html">Читати дослідження →</a>
+        <button class="ghost" onclick="show(0)">Ще раз</button>
+      </div>
+    </section>
+  </div>
+</div>
+<script>
+const cards=[...document.querySelectorAll('.card')];
+const prog=document.getElementById('progress');
+cards.forEach(()=>{const i=document.createElement('i');i.appendChild(document.createElement('b'));prog.appendChild(i);});
+let cur=0;
+function countUp(el){
+  const to=+el.dataset.to, dec=+el.dataset.dec, t0=performance.now(), dur=1100;
+  const fmt=v=>dec? v.toFixed(dec).replace('.',',') : Math.round(v).toLocaleString('uk-UA');
+  if(matchMedia('(prefers-reduced-motion: reduce)').matches){el.textContent=fmt(to);return;}
+  (function step(t){const k=Math.min(1,(t-t0)/dur), e=1-Math.pow(1-k,3); el.textContent=fmt(to*e); if(k<1) requestAnimationFrame(step);})(t0);
+}
+function show(n){
+  cur=Math.max(0,Math.min(cards.length-1,n));
+  cards.forEach((c,i)=>c.classList.toggle('on',i===cur));
+  const c=cards[cur];
+  document.getElementById('deck').style.background=c.dataset.bg;
+  [...prog.children].forEach((p,i)=>p.classList.toggle('done',i<=cur));
+  c.querySelectorAll('.count').forEach(countUp);
+  c.querySelectorAll('.fill').forEach(f=>{f.style.width='0';setTimeout(()=>f.style.width=f.dataset.w+'%',120);});
+  const onLast=cur===cards.length-1;
+  document.querySelector('.tap.next').style.display=onLast?'none':'';
+}
+function go(d){ const q=cards[cur].querySelector('.choices'); if(d>0 && q && !q.dataset.done){ q.querySelector('button').focus(); } show(cur+d); }
+document.querySelectorAll('.choices').forEach(q=>{
+  const ans=+q.dataset.answer;
+  [...q.children].forEach((b,i)=>b.addEventListener('click',e=>{
+    e.stopPropagation();
+    [...q.children].forEach((x,j)=>x.classList.add(j===ans?'right':'wrong'));
+    q.dataset.done=1; q.parentElement.querySelector('.reveal').classList.add('show');
+  }));
+});
+document.addEventListener('keydown',e=>{ if(['ArrowRight',' ','Enter'].includes(e.key)&&e.target.tagName!=='BUTTON'){e.preventDefault();go(1);} if(e.key==='ArrowLeft') go(-1); });
+let sx=null; document.addEventListener('touchstart',e=>sx=e.touches[0].clientX,{passive:true});
+document.addEventListener('touchend',e=>{ if(sx===null) return; const dx=e.changedTouches[0].clientX-sx; if(Math.abs(dx)>50) go(dx<0?1:-1); sx=null; });
+show(0);
+</script>
+</body>
+</html>

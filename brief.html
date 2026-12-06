@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Дослідження · Легко зайти, легко вийти? Зобов’язання в Україні під час війни</title>
+<meta name="description" content="Стислий виклад дослідження: чи зникають довгострокові зобов’язання в Україні, чи змінюють форму, і чи це європейський тренд, чи наслідок війни?">
+<style>
+  :root{ --bg:#fbfaf7; --surface:#ffffff; --ink:#191919; --muted:#666; --line:#e6e3dc; --ua:#257de0; --eu:#f47230; --s3:#00b894; --s4:#f2a600; }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:Georgia,"Iowan Old Style","Times New Roman",serif;font-size:18px;line-height:1.6}
+  .ui,h1,h2,h3,.kicker,nav,figcaption,.note,table,.tip,.legend,.chip,footer,.btn{font-family:"Inter","Helvetica Neue",Arial,sans-serif}
+  header.hero{background:#1b1b3a;color:#fff;padding:64px 24px 56px}
+  .wrap{max-width:760px;margin:0 auto;padding:0 24px}
+  header .wrap{padding:0}
+  .kicker{font-size:13px;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:#9fb6ff}
+  h1{font-size:clamp(32px,5vw,48px);line-height:1.08;margin:12px 0 16px;letter-spacing:-.02em}
+  header p{color:rgba(255,255,255,.82);font-size:19px;margin:0 0 10px}
+  .authors{font-size:14px;color:rgba(255,255,255,.7);margin-top:18px}
+  .btn{display:inline-block;margin-top:22px;margin-right:10px;padding:10px 18px;border-radius:999px;font-size:15px;font-weight:700;text-decoration:none}
+  .btn.light{background:#fff;color:#1b1b3a}.btn.line{border:2px solid #fff;color:#fff}
+  nav{position:sticky;top:0;z-index:10;background:rgba(251,250,247,.94);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+  nav .wrap{display:flex;gap:18px;overflow-x:auto;padding:12px 24px;font-size:14px;font-weight:600;white-space:nowrap}
+  nav a{color:var(--muted);text-decoration:none} nav a:hover{color:var(--ink)}
+  section{padding:48px 0 16px}
+  h2{font-size:28px;line-height:1.2;margin:6px 0 14px;letter-spacing:-.01em}
+  h3{font-size:19px;margin:28px 0 8px}
+  .kicker.dark{color:#2370cd}
+  .answer{font-size:21px;line-height:1.45;border-left:4px solid var(--ua);padding:4px 0 4px 18px;margin:18px 0}
+  figure{margin:26px 0;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:18px 18px 12px}
+  figcaption{font-size:15px;font-weight:700;margin-bottom:6px}
+  .note{font-size:12.5px;color:var(--muted);margin-top:8px;line-height:1.45}
+  .legend{display:flex;flex-wrap:wrap;gap:14px;font-size:13px;color:#333;margin:6px 0 4px}
+  .legend span{display:inline-flex;align-items:center;gap:6px}
+  .legend i{width:14px;height:3px;border-radius:2px;display:inline-block}
+  .legend i.dot{width:10px;height:10px;border-radius:50%}
+  svg{display:block;width:100%;height:auto;overflow:visible}
+  svg text{font-family:"Inter","Helvetica Neue",Arial,sans-serif}
+  .tip{position:fixed;pointer-events:none;background:#191919;color:#fff;font-size:13px;line-height:1.4;padding:8px 10px;border-radius:8px;opacity:0;transition:opacity .12s;z-index:50;max-width:260px}
+  table{width:100%;border-collapse:collapse;font-size:14px;line-height:1.4;margin:16px 0}
+  th,td{text-align:left;padding:8px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+  th{font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
+  .chip{display:inline-block;font-size:12px;font-weight:700;padding:2px 8px;border-radius:999px;background:#eef3fc;color:#1757ac;margin:0 4px 4px 0}
+  .chip.war{background:#fdeee6;color:#a8470f}
+  details{margin:10px 0 0;font-size:15px} summary{cursor:pointer;font-family:Inter,Arial,sans-serif;font-weight:700;font-size:14px;color:#2370cd}
+  footer{padding:40px 0 60px;font-size:13px;color:var(--muted);line-height:1.6}
+  footer a{color:#2370cd}
+  .tbl-toggle{font-size:12px;font-weight:700;color:#2370cd;background:none;border:0;cursor:pointer;padding:0;margin-top:6px}
+  .datatable{display:none}.datatable.show{display:table}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <div class="kicker">Стислий виклад дослідження · Соціологія, KSE · 2026/2027</div>
+    <h1>Легко зайти, легко вийти? Довгострокові зобов’язання зникають чи змінюють форму?</h1>
+    <p>Свідчення світових трендів і України під час війни у чотирьох сферах: робота, стосунки, хобі та навчання, громадське життя.</p>
+    <div class="authors">Анастасія Мостова · Микола Сухінін · Марія Скальська · Соломія Полунець</div>
+    <a class="btn light" href="index.html">← Назад до Wrapped-історії</a>
+  </div>
+</header>
+<nav><div class="wrap">
+  <a href="#question">Питання</a><a href="#method">Метод</a><a href="#work">Робота</a><a href="#love">Стосунки</a><a href="#hobbies">Хобі</a><a href="#civic">Громадське життя</a><a href="#synthesis">Синтез</a><a href="#sources">Джерела</a>
+</div></nav>
+
+<main class="wrap">
+<section id="question">
+  <div class="kicker dark">Питання</div>
+  <h2>Спільний європейський тренд чи війна?</h2>
+  <p>Довгострокові зобов’язання слабшають у сталих демократіях: частка членів профспілок у країнах ОЕСР скоротилася вдвічі з 1985 до 2023/24 року, а членство в партіях у Європі падає десятиліттями. Соціологи сперечаються, чи зобов’язання зникають, чи лише змінюють форму, переходячи до коротших, особистіших і гнучкіших зв’язків.</p>
+  <p>Україна поділяє довгострокові тренди Європи, а з 24 лютого 2022 року живе в повномасштабній війні. Це дає змогу поставити питання, яке неможливо поставити в стабільних суспільствах: <b>зміна зобов’язань в Україні — це частина спільного європейського тренду чи наслідок війни?</b></p>
+  <p class="answer"><b>Коротка відповідь:</b> у жодній сфері зобов’язання не зникли. Війна здебільшого прискорила й перенаправила їх: від довгих, інституційних і «дорогих» зв’язків до коротких, особистих і портативних.</p>
+</section>
+
+<section id="method">
+  <div class="kicker dark">Як ми вимірювали</div>
+  <h2>Три виміри, одне порівняння</h2>
+  <p><b>Зобов’язання</b> ми розуміємо як тривкий зв’язок із діяльністю, організацією чи людиною, який тримається на тому, що в нього вкладено, і на тому, чого коштуватиме вихід (Becker, 1960). Кожен показник вимірює один із трьох вимірів: <b>тривалість</b> (скільки триває зв’язок), <b>інвестиції</b> (час, зусилля, гроші) і <b>ціна виходу</b> (чого коштує його розірвати).</p>
+  <p>Головний інструмент — <b>різниця змін</b>: зміна в Україні мінус зміна в європейській контрольній групі за ті самі роки. Схожа зміна означає спільний тренд; більша зміна в Україні вказує на війну. Основна контрольна група — десять країн, які є в усіх хвилях Європейського соціального дослідження (Бельгія, Швейцарія, Фінляндія, Франція, Угорщина, Ірландія, Нідерланди, Норвегія, Португалія, Словенія); де ESS не має потрібного показника, порівнюємо з ЄС-27 або Польщею.</p>
+  <h3>Три пояснення, які ми перевіряли</h3>
+  <p><span class="chip">H1 культурне</span> цінності зміщуються до коротшої, рефлексивної участі, тож Європа має змінюватися так само, і першою — молодь.<br>
+     <span class="chip war">H2 структурне</span> короткі зобов’язання — раціональна відповідь на невизначеність, тож Україна має змінюватися сильніше за Європу й слідом за ходом війни.<br>
+     <span class="chip">H3 перенесення</span> зобов’язання не зникають, а переходять в інші форми й на інші об’єкти.</p>
+</section>
+
+<section id="work">
+  <div class="kicker dark">Частина 1 · Робота і кар’єра</div>
+  <h2>Прив’язаність втрималася й перейшла від роботодавця до власних навичок</h2>
+  <p>Формальна прив’язаність до роботи під час війни не ослабла. Частка працівників із безстроковим контрактом зросла з 81,7% до 87,8%, трохи більше, ніж у Європі, і ця зміна однакова в усіх вікових групах: це ефект періоду війни, а не цінностей нового покоління. Працівники, чию роботу можна виконувати віддалено, зберегли контракти й різко наростили навчання для роботи, а ті, хто працює на місці, і Європа — ні.</p>
+  <figure>
+    <figcaption>Рисунок 1. Прив’язаність до роботи, 2012 → 2023, %</figcaption>
+    <div class="legend"><span><i class="dot" style="background:var(--ua)"></i>Україна</span><span><i class="dot" style="background:var(--eu)"></i>Європа (10 країн)</span><span style="color:var(--muted)">○ початок (2012) → ● кінець (2023)</span></div>
+    <div id="fig-work"></div>
+    <div class="note">Джерело: Європейське соціальне дослідження, хвилі 6 і 11, зважені дані (Частина 1). «2023» = хвиля 11; польовий етап в Україні — квітень–липень 2024. Віддалені професії = індекс телепрацездатності ≥ 0,5.</div>
+  </figure>
+  <p>Залученість показує другу половину історії: частка залучених у роботу працівників упала з 24% до 18% (Gallup). Люди тримаються за роботу, але їх утримують радше обставини — нестача кадрів, імовірна заміна мобілізованих чоловіків на формальних посадах, — ніж вибір.</p>
+</section>
+
+<section id="love">
+  <div class="kicker dark">Частина 2 · Стосунки</div>
+  <h2>Зобов’язання стиснулися в часі й перейшли від дітей до партнера</h2>
+  <p>У 2022 році шлюбів побільшало, а розлучення відкладали; потім розлучення досягли піку у 2024-му — 94 на 100 шлюбів — і знизилися у 2025-му. Народжуваність падала щороку. Україна досі одружується частіше за ЄС (близько 5,3 проти 4,0 на 1 000 осіб), але розлучається приблизно вдвічі частіше, а народжуваність приблизно на третину нижча за рекордно низький рівень ЄС.</p>
+  <figure>
+    <figcaption>Рисунок 2. Шлюби, розлучення й народження в Україні, 2019–2025, тис.</figcaption>
+    <div class="legend"><span><i style="background:var(--ua)"></i>Шлюби</span><span><i style="background:var(--eu)"></i>Розлучення (РАЦС + суди)</span><span><i style="background:var(--s3)"></i>Народження</span></div>
+    <div id="fig-love"></div>
+    <div class="note">Джерело: Мін’юст і ДСА через Опендатабот; Держстат (Частина 2). Кількість розлучень за 2021–2023 роки приблизна; шлюби 2020 року відображають COVID-19.</div>
+  </figure>
+  <figure>
+    <figcaption>Рисунок 3. Пошуковий інтерес Google до слів про стосунки, Україна, грудень 2021 – листопад 2026</figcaption>
+    <div class="legend"><span><i style="background:var(--ua)"></i>дейтинг</span><span><i style="background:var(--eu)"></i>гостинг</span><span><i style="background:var(--s3)"></i>розлучення онлайн</span><span><i style="background:var(--s4)"></i>шлюб онлайн</span></div>
+    <div id="fig-trends"></div>
+    <div class="note">Джерело: Google Trends, один експорт (0–100 у межах експорту), вивантажено 6 грудня 2026; грудень 2026 не показано як неповний. Наведіть курсор, щоб побачити значення за місяць. Пошуковий інтерес вимірює увагу, а не поведінку.</div>
+  </figure>
+  <p>Пошуки «розлучення онлайн» досягли піку в жовтні 2022 року — у рік, коли розлучень було найменше: попит з’явився раніше за дію. Пошуки «шлюб онлайн» сягають максимуму, коли послуга запрацювала в Дії (вересень 2024). Словник «рідкого» дейтингу зростає — пошуки «гостингу» приблизно потроїлися, — але невизначені стосунки майже не видно в даних.</p>
+</section>
+
+<section id="hobbies">
+  <div class="kicker dark">Частина 3 · Хобі та навчання</div>
+  <h2>Дозвілля, прив’язане до місця, впало сильніше, ніж у Європі; навчання йшло за спільним трендом</h2>
+  <p>Регулярним заняттям за розкладом потрібні передбачувані місце й час — саме те, що забирають комендантська година, повітряні тривоги, блекаути й переміщення. Пошуковий інтерес до спорту й фітнесу в Україні впав на третину, а в Польщі зріс. Інтерес до курсів упав в обох країнах, тож це падіння здебільшого спільне; інтерес до мовних застосунків в обох зріс.</p>
+  <figure>
+    <figcaption>Рисунок 4. Зміна пошукового інтересу Google, 2021 → 2025, %</figcaption>
+    <div class="legend"><span><i class="dot" style="background:var(--ua)"></i>Україна</span><span><i class="dot" style="background:var(--eu)"></i>Польща (контроль)</span></div>
+    <div id="fig-hobbies"></div>
+    <div class="note">Джерело: Google Trends, річні середні місячних індексів, власні розрахунки (Частина 3). Індекси порівнянні лише в межах однієї країни; українські запити поєднують українське й російське написання.</div>
+  </figure>
+  <p>Ті, хто зберіг зобов’язання, роблять це в портативних формах і інтенсивніше: частка тих, хто читає книжки щодня, зросла з 8% (2020) до 17% (2023), а частка завершених безкоштовних курсів на Prometheus — приблизно з 16% до 30%. Там, де вихід коштував дорого, — у конкурсних стипендійних програмах — курси завершували у два-три рази частіше.</p>
+</section>
+
+<section id="civic">
+  <div class="kicker dark">Частина 4 · Громадська участь</div>
+  <h2>Від членства до разових, особистих дій</h2>
+  <p>Частка тих, хто волонтерив для неприбуткових організацій, зросла з 6,4% у січні–лютому 2022 року до 16,5% у 2024-му, а в Європі майже не змінилася: +9,3 відсоткового пункту понад європейський тренд. Прихильність до політичних партій обвалилася — з 42% (2012) до 10% (2024), — тоді як у Європі трималася на рівні близько 46%. Лише повільне скорочення членства в профспілках схоже на спільний європейський тренд.</p>
+  <figure>
+    <figcaption>Рисунок 5. Громадська участь, ESS хвилі 6, 10 і 11, % за останні 12 місяців</figcaption>
+    <div class="legend"><span><i style="background:var(--ua)"></i>Україна</span><span><i style="background:var(--eu)"></i>Європа (10 країн)</span><span style="color:var(--muted)">затінено = повномасштабна війна</span></div>
+    <div id="fig-civic"></div>
+    <div class="note">Джерело: ESS, хвилі 6, 10 і 11 за публікаціями Москотіної (2026a, 2026b); власні розрахунки (Частина 4). Хвилю 10 в Україні проведено в січні–лютому 2022 року, до вторгнення; хвилю 11 — у квітні–липні 2024. Волонтерство в хвилі 6 не наводилося.</div>
+  </figure>
+  <p>Сплеск згасає. За CAF World Giving Index, частка тих, хто волонтерив за останній місяць, упала з 37% (2022) до 27% (2023), а в Європі не змінилася; у 2025 році донатили або волонтерили 62% дорослих — проти 80–85% у 2023–2024 роках (Фонд Загорія). Недовіра до фондів зросла приблизно з 30% до 52%, а допомога перейшла до конкретних людей: 1,8 мільйона людей донатять на особисті «банки». Волонтерство зросло більш ніж удвічі, тоді як загальна довіра до людей лишилася на довоєнному низькому рівні: солідарність тримається на особистих зв’язках, а не на довірі до інституцій.</p>
+</section>
+
+<section id="synthesis">
+  <div class="kicker dark">Синтез</div>
+  <h2>Швидко зайти й триматися через обставини</h2>
+  <table>
+    <thead><tr><th>Сфера</th><th>Звідки → куди</th><th>Тренд чи війна?</th><th>Гіпотези</th></tr></thead>
+    <tbody>
+      <tr><td><b>Робота</b></td><td>роботодавець → власні навички</td><td>формальна прив’язаність трохи вища, ніж у Європі; зростання навчання — специфічно українське</td><td>H2, H3</td></tr>
+      <tr><td><b>Стосунки</b></td><td>діти → партнер; рішення стиснулися в часі</td><td>народжуваність і розлучення далеко за межами ЄС; падіння кількості шлюбів почалося до 2022</td><td>H2, H3; H1 частково</td></tr>
+      <tr><td><b>Хобі та навчання</b></td><td>прив’язані до місця → портативні</td><td>спорт — вплив війни; навчання — спільний тренд</td><td>H2, H1, H3</td></tr>
+      <tr><td><b>Громадське життя</b></td><td>членство → особисті, разові дії</td><td>волонтерство й обвал партійності — війна; профспілки — спільний тренд</td><td>H2, H3; H1 частково</td></tr>
+    </tbody>
+  </table>
+  <p>У всіх чотирьох сферах війна не зменшила зобов’язання загалом — вона змінила їхній об’єкт і форму. Сильніше за Європу змінилося те, що найбільше залежить від безпеки й передбачуваного майбутнього: народження дітей, регулярне дозвілля, партійна політика і, в короткій перспективі, масова допомога. Там, де Україна рухалася разом із Європою, — навчання, профспілки, довге падіння кількості шлюбів — краще пасує культурне пояснення, але єдина пряма перевірка за віком показала однакову зміну в усіх вікових групах.</p>
+  <p class="answer">Назва роботи питала, чи стали зобов’язання «легко зайти, легко вийти». Відповідь: <b>швидко зайти й триматися через обставини.</b> Українці швидко беруть на себе зобов’язання в нових формах і полишають старі, інституційні, — але не перестали їх брати.</p>
+  <details><summary>Обмеження</summary>
+    <p>Частини використовують різні контрольні групи й типи даних (мікродані або таблиці ESS, реєстрові показники, пошукові дані). Воєнні вибірки не охоплюють біженців, військових і жителів окупованих територій, а остання хвиля ESS в Україні проведена у 2024 році. Висновки стосуються напряму змін, а не їхнього точного розміру. Хвиля 12 ESS дасть другу воєнну точку.</p>
+  </details>
+</section>
+
+<section id="sources">
+  <div class="kicker dark">Основні джерела</div>
+  <h2>Дані й література</h2>
+  <p style="font-size:15px;line-height:1.55">
+  Європейське соціальне дослідження, хвилі 6, 10 (Ukrainian ESS 2022) і 11 · Moskotina, R. (2026a, 2026b), <a href="https://zenodo.org/records/18377599">ESS хвилі 6–10</a> і <a href="https://zenodo.org/records/18595343">хвилі 10–11</a>, KSE · Євростат · Мін’юст і ДСА через Опендатабот · Google Trends · Gallup State of the Global Workplace · Український інститут книги та Info Sapiens · Prometheus через DOU · <a href="https://zagoriy.foundation/wp-content/uploads/2026/06/blagodijnist-v-ukrayini-2025-1.pdf">Фонд Загорія і SOCIS (2025)</a> · CAF World Giving Index 2023, 2024.<br><br>
+  Becker (1960) · Bennett & Segerberg (2012) · Durkheim (1915) · Hustinx & Lammertyn (2003) · Rosa (2013) · Standing (2011) · van Biezen (2013) · OECD (2025).
+  </p>
+  <p style="font-size:15px">Дані, використані на цій сторінці: папка <a href="data/">data/</a> репозиторію.</p>
+</section>
+</main>
+<footer><div class="wrap">Курсовий проєкт, Соціологія, Київська школа економіки, 2026/2027. Цифри взято з повного тексту роботи; методи, таблиці й повний список літератури — там.</div></footer>
+<div class="tip" id="tip"></div>
+
+<script>
+const C={ua:'#257de0',eu:'#f47230',s3:'#00b894',s4:'#f2a600',ink:'#191919',muted:'#666',grid:'#ebe8e1'};
+const tip=document.getElementById('tip');
+function showTip(html,e){tip.innerHTML=html;tip.style.opacity=1;const x=Math.min(e.clientX+14,innerWidth-270);tip.style.left=x+'px';tip.style.top=(e.clientY+14)+'px';}
+function hideTip(){tip.style.opacity=0;}
+const NS='http://www.w3.org/2000/svg';
+function el(tag,attrs,parent){const n=document.createElementNS(NS,tag);for(const k in attrs)n.setAttribute(k,attrs[k]);if(parent)parent.appendChild(n);return n;}
+function txt(parent,x,y,s,attrs={}){const t=el('text',Object.assign({x,y,'font-size':12,fill:C.muted},attrs),parent);t.textContent=s;return t;}
+
+/* Dumbbell: rows [{label, series:[{name,color,a,b}]}] */
+function dumbbell(id,rows,opt){
+  const W=700,rowH=opt.rowH||54,top=24,left=opt.left||220,right=60,H=top+rows.length*rowH+10;
+  const svg=el('svg',{viewBox:`0 0 ${W} ${H}`,role:'img','aria-label':opt.aria},document.getElementById(id));
+  const min=opt.min??0,max=opt.max;const sx=v=>left+(v-min)/(max-min)*(W-left-right);
+  opt.ticks.forEach(t=>{el('line',{x1:sx(t),x2:sx(t),y1:top-8,y2:H-6,stroke:C.grid},svg);txt(svg,sx(t),top-12,t+(opt.unit||''),{'text-anchor':'middle','font-size':11});});
+  if(min<0) el('line',{x1:sx(0),x2:sx(0),y1:top-8,y2:H-6,stroke:'#bbb'},svg);
+  rows.forEach((r,i)=>{
+    const y0=top+i*rowH+16;
+    txt(svg,0,y0+8,r.label,{fill:C.ink,'font-size':13});
+    r.series.forEach((s,j)=>{
+      const y=y0+j*16;
+      const a=s.a,b=s.b;
+      if(a!=null) el('line',{x1:sx(a),x2:sx(b),y1:y,y2:y,stroke:s.color,'stroke-width':2,'stroke-opacity':.55},svg);
+      if(a!=null) el('circle',{cx:sx(a),cy:y,r:4,fill:'#fff',stroke:s.color,'stroke-width':2},svg);
+      const end=el('circle',{cx:sx(b),cy:y,r:6,fill:s.color,stroke:'#fff','stroke-width':2},svg);
+      const up=a==null?b>=0:b>=a; txt(svg,sx(b)+(up?10:-10),y+4,String((opt.fmt||(v=>v))(b)).replace('.',','),{'text-anchor':up?'start':'end','font-size':11,fill:C.ink});
+      const hit=el('rect',{x:Math.min(sx(a??b),sx(b))-10,y:y-8,width:Math.abs(sx(b)-sx(a??b))+20,height:16,fill:'transparent'},svg);
+      hit.addEventListener('mousemove',e=>showTip(`<b>${r.label}</b><br>${s.name}: ${a==null?'':String(a).replace('.',',')+(opt.unit||'')+' → '}${String(b).replace('.',',')}${opt.unit||''}`,e));hit.addEventListener('mouseleave',hideTip);
+    });
+  });
+}
+
+/* Line chart with crosshair */
+function lines(id,xs,series,opt){
+  const W=opt.w||700,H=opt.h||300,l=opt.l||44,r=20,t=14,b=34;
+  const svg=el('svg',{viewBox:`0 0 ${W} ${H}`,role:'img','aria-label':opt.aria},document.getElementById(id));
+  const n=xs.length;const sx=i=>l+i*(W-l-r)/(n-1);const sy=v=>t+(1-(v-opt.min)/(opt.max-opt.min))*(H-t-b);
+  if(opt.shade) opt.shade.forEach(([i0,i1])=>el('rect',{x:sx(i0),y:t,width:sx(i1)-sx(i0),height:H-t-b,fill:'#f1eee8'},svg));
+  opt.ticks.forEach(v=>{el('line',{x1:l,x2:W-r,y1:sy(v),y2:sy(v),stroke:C.grid},svg);txt(svg,l-8,sy(v)+4,v,{'text-anchor':'end','font-size':11});});
+  xs.forEach((x,i)=>{if(opt.xlabel(i)) txt(svg,sx(i),H-12,opt.xlabel(i),{'text-anchor':'middle','font-size':11});});
+  (opt.events||[]).forEach(ev=>{el('line',{x1:sx(ev.i),x2:sx(ev.i),y1:t,y2:H-b,stroke:'#999','stroke-dasharray':'3 3'},svg);txt(svg,sx(ev.i)+(ev.end?-4:4),t+10+(ev.dy||0),ev.label,{'font-size':10.5,fill:'#555','text-anchor':ev.end?'end':'start'});});
+  series.forEach(s=>{
+    let d='',pen=false;s.v.forEach((v,i)=>{if(v==null){pen=false;return;}d+=(pen?'L':'M')+sx(i)+','+sy(v);pen=true;});
+    el('path',{d,fill:'none',stroke:s.color,'stroke-width':2,'stroke-linejoin':'round','stroke-linecap':'round'},svg);
+    if(opt.dots) s.v.forEach((v,i)=>{if(v!=null) el('circle',{cx:sx(i),cy:sy(v),r:4.5,fill:s.color,stroke:'#fff','stroke-width':2},svg);});
+  });
+  const cross=el('line',{y1:t,y2:H-b,stroke:'#191919','stroke-width':1,opacity:0},svg);
+  const ov=el('rect',{x:l,y:t,width:W-l-r,height:H-t-b,fill:'transparent'},svg);
+  ov.addEventListener('mousemove',e=>{
+    const p=svg.createSVGPoint();p.x=e.clientX;p.y=e.clientY;const q=p.matrixTransform(svg.getScreenCTM().inverse());
+    const i=Math.max(0,Math.min(n-1,Math.round((q.x-l)/((W-l-r)/(n-1)))));
+    cross.setAttribute('x1',sx(i));cross.setAttribute('x2',sx(i));cross.setAttribute('opacity',.35);
+    showTip(`<b>${opt.xname(i)}</b><br>`+series.map(s=>`<span style="color:${s.color}">●</span> ${s.name}: ${s.v[i]==null?'—':opt.fmt(s.v[i])}`).join('<br>'),e);
+  });
+  ov.addEventListener('mouseleave',()=>{cross.setAttribute('opacity',0);hideTip();});
+}
+
+/* Figure 1 work */
+dumbbell('fig-work',[
+  {label:'Безстроковий контракт (наймані)',series:[{name:'Україна',color:C.ua,a:81.7,b:87.8},{name:'Європа',color:C.eu,a:81.5,b:85.7}]},
+  {label:'Безробіття 3+ міс. за 5 років',series:[{name:'Україна',color:C.ua,a:30.9,b:17.1},{name:'Європа',color:C.eu,a:18.9,b:12.7}]},
+  {label:'Навчання, віддалені професії',series:[{name:'Україна',color:C.ua,a:22.8,b:34.7},{name:'Європа',color:C.eu,a:58.9,b:58.6}]},
+  {label:'Навчання, робота на місці',series:[{name:'Україна',color:C.ua,a:13.4,b:14.1},{name:'Європа',color:C.eu,a:40.1,b:39.0}]},
+],{max:100,ticks:[0,25,50,75,100],unit:'%',aria:'Прив’язаність до роботи в Україні та Європі, 2012–2023'});
+
+/* Figure 2 relationships */
+lines('fig-love',[2019,2020,2021,2022,2023,2024,2025],[
+  {name:'Шлюби',color:C.ua,v:[237.9,168.0,214.0,222.9,186.1,150.2,165.6]},
+  {name:'Розлучення (РАЦС + суди)',color:C.eu,v:[null,null,121.4,91.0,128.0,141.8,124.8]},
+  {name:'Народження',color:C.s3,v:[null,299.1,273.8,206.0,187.4,176.7,168.8]},
+],{min:0,max:320,ticks:[0,100,200,300],dots:true,h:280,xlabel:i=>2019+i,xname:i=>2019+i,fmt:v=>v.toFixed(1).replace('.',',')+' тис.',shade:[[3,6]],aria:'Шлюби, розлучення й народження в Україні, 2019–2025'});
+
+/* Figure 3 trends (Dec 2021 - Nov 2026) */
+const months=[];for(let y=2021,m=12;!(y===2026&&m===12);){months.push([y,m]);m++;if(m>12){m=1;y++;}}
+const T={
+ dating:[29,41,30,35,37,32,41,42,29,29,31,45,39,60,50,51,44,54,50,65,50,58,38,40,35,48,42,46,30,53,48,42,46,49,54,48,30,35,49,47,53,43,34,43,38,35,38,39,36,45,39,39,53,59,54,55,53,54,48,55],
+ marOnline:[14,26,17,44,45,36,32,41,44,53,56,40,30,57,52,66,61,40,36,43,39,41,36,31,41,49,40,33,38,38,52,36,43,100,40,33,27,50,39,39,45,31,33,31,53,45,39,31,29,52,35,37,35,35,38,40,35,34,49,97],
+ divOnline:[23,28,23,26,37,39,51,53,65,74,87,67,56,59,47,58,51,70,55,66,63,61,50,46,42,54,39,48,51,53,42,61,55,56,64,40,43,51,50,56,44,42,46,51,51,65,44,46,45,51,44,44,48,43,45,47,60,41,24,22],
+ ghost:[0,0,7,14,8,9,8,0,0,15,16,15,15,15,14,10,12,13,14,12,14,41,27,31,26,28,30,28,17,10,15,0,15,18,22,14,25,9,51,29,22,18,32,24,21,22,31,23,15,17,23,13,19,30,35,37,64,21,21,18]
+};
+const MN=['Січ','Лют','Бер','Кві','Тра','Чер','Лип','Сер','Вер','Жов','Лис','Гру'];
+lines('fig-trends',months,[
+  {name:'дейтинг',color:C.ua,v:T.dating},
+  {name:'гостинг',color:C.eu,v:T.ghost},
+  {name:'розлучення онлайн',color:C.s3,v:T.divOnline},
+  {name:'шлюб онлайн',color:C.s4,v:T.marOnline},
+],{min:0,max:100,ticks:[0,25,50,75,100],h:320,xlabel:i=>months[i][1]===1?String(months[i][0]):'',xname:i=>MN[months[i][1]-1]+' '+months[i][0],fmt:v=>v,
+  events:[{i:2,label:'24 лютого 2022'},{i:33,label:'Шлюб онлайн у Дії',dy:12},{i:57,label:'Розлучення онлайн у Дії',dy:24,end:true}],aria:'Місячний пошуковий інтерес до чотирьох слів про стосунки в Україні'});
+
+/* Figure 4 hobbies */
+dumbbell('fig-hobbies',[
+  {label:'Спорт і фітнес',series:[{name:'Україна',color:C.ua,a:null,b:-33},{name:'Польща',color:C.eu,a:null,b:14}]},
+  {label:'Курси мов і програмування',series:[{name:'Україна',color:C.ua,a:null,b:-45},{name:'Польща',color:C.eu,a:null,b:-22}]},
+  {label:'Duolingo',series:[{name:'Україна',color:C.ua,a:null,b:139},{name:'Польща',color:C.eu,a:null,b:129}]},
+],{min:-60,max:160,ticks:[-50,0,50,100,150],unit:'%',fmt:v=>(v>0?'+':'')+v+'%',aria:'Зміна пошукового інтересу 2021–2025, Україна і Польща'});
+/* draw bars from zero for hobbies */
+(function(){const svg=document.querySelector('#fig-hobbies svg');const W=700,left=220,right=60;const sx=v=>left+(v+60)/220*(W-left-right);
+  svg.querySelectorAll('circle').forEach(c=>{const x=+c.getAttribute('cx'),y=+c.getAttribute('cy');const ln=el('line',{x1:sx(0),x2:x,y1:y,y2:y,stroke:c.getAttribute('fill'),'stroke-width':6,'stroke-linecap':'round','stroke-opacity':.8});svg.insertBefore(ln,c);});})();
+
+/* Figure 5 civic small multiples */
+(function(){
+  const host=document.getElementById('fig-civic');host.style.display='grid';host.style.gridTemplateColumns='repeat(auto-fit,minmax(150px,1fr))';host.style.gap='8px';
+  const P=[['Волонтерили для неприбуткових',null,6.4,16.5,null,23.0,23.8],['Підписали петицію',3.1,8.3,11.1,20.4,23.6,22.3],['Близькість до партії',42.0,30.2,10.2,46.2,46.1,45.9],['Члени профспілки',14.9,14.4,10.5,19.4,17.6,16.3]];
+  P.forEach(p=>{const d=document.createElement('div');d.id='c'+Math.random().toString(36).slice(2);host.appendChild(d);
+    const cap=document.createElement('div');cap.textContent=p[0];cap.style.cssText='font:700 13px Inter,Arial,sans-serif;margin:0 0 2px';d.appendChild(cap);
+    const mx=Math.ceil(Math.max(...p.slice(1).filter(v=>v!=null))*1.15/5)*5;
+    lines(d.id,['R6 2012','R10 2022','R11 2023'],[{name:'Україна',color:C.ua,v:p.slice(1,4)},{name:'Європа',color:C.eu,v:p.slice(4,7)}],
+      {min:0,max:mx,ticks:[0,Math.round(mx/2),mx],dots:true,w:280,h:230,l:34,shade:[[1,2]],xlabel:i=>['2012','2022','2023'][i],xname:i=>['Хвиля 6 (2012)','Хвиля 10 (січ–лют 2022)','Хвиля 11 (2023; в Україні 2024)'][i],fmt:v=>v.toFixed(1).replace('.',',')+'%',aria:p[0]+', Україна і Європа'});
+  });
+})();
+</script>
+</body>
+</html>
