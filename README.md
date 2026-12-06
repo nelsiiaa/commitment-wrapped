@@ -1,9 +1,9 @@
-# Легко зайти, легко вийти? — Зобов’язання Wrapped
+# Commitment Wrapped: Easy In, Easy Out?
 
-Інтерактивна версія курсового дослідження з соціології (Київська школа економіки, 2026/2027): чи зникають довгострокові зобов’язання в Україні, чи змінюють форму, і чи це спільний європейський тренд, чи наслідок війни.
+An interactive version of a sociology course project (Kyiv School of Economics, 2026/2027): is long-term commitment in Ukraine disappearing or changing form, and is it a common European trend or an effect of the war?
 
-- `index.html` — історія у форматі Wrapped (картки, гортаються тапом, свайпом або стрілками).
-- `brief.html` — стислий виклад дослідження з інтерактивними графіками.
-- `data/` — дані, використані на сторінках (Google Trends для частини 2, розрахунки ESS для частини 4).
+- `index.html` — the story in a Wrapped format (cards advance automatically; tap, swipe or use the arrow keys).
+- `brief.html` — a short research brief with interactive charts.
+- `data/` — data used on the pages (Google Trends for Part 2, ESS calculations for Part 4).
 
-Автори: Анастасія Мостова, Микола Сухінін, Марія Скальська, Соломія Полунець.
+Authors: Anastasiia Mostova, Sukhinin Mykola, Skalska Mariia, Polunets Solomiia.
