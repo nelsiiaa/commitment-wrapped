@@ -30,6 +30,7 @@
   .card{position:absolute;inset:0;padding:96px 30px 84px;display:flex;flex-direction:column;justify-content:flex-end;z-index:2;opacity:0;pointer-events:none}
   .card.center{justify-content:center;text-align:center}
   .card.on{opacity:1;pointer-events:auto}
+  .card.on:has(.choices),.card.on:has(.cta){z-index:4}
   .card .a{opacity:0;transform:translateY(28px)}
   .card.on .a{animation:rise .7s cubic-bezier(.2,.9,.2,1) forwards}
   .card.on .a:nth-child(1){animation-delay:.05s}.card.on .a:nth-child(2){animation-delay:.22s}.card.on .a:nth-child(3){animation-delay:.42s}
@@ -110,18 +111,16 @@
     <div class="eyebrow a">01 · Work</div>
     <h2 class="a">Commitment to work didn't break.</h2>
     <div class="big pop"><span class="count" data-to="87.8" data-dec="1">0</span><small>%</small></div>
-    <p class="lead a">of employees had an unlimited contract in 2023, up from 81.7% in 2012. Europe rose less: <b>81.5% → 85.7%</b>.</p>
+    <p class="lead a">of employees had an unlimited contract in 2023, up from 81.7% in 2012 — <b>slightly more than in Europe</b>.</p>
     <div class="src a">European Social Survey, rounds 6 and 11 · Part 1</div>
   </section>
 
   <section class="card" data-p="violet">
     <div class="eyebrow a">01 · Work</div>
-    <h2 class="a" style="margin-bottom:24px">People who could work remotely invested in themselves.</h2>
+    <h2 class="a" style="margin-bottom:24px">Remote-capable workers invested in their own skills.</h2>
     <div class="stats a">
-      <div><div class="lbl">Job training, remote jobs</div><div class="v">+11.9 pp</div><div class="s">22.8% → 34.7% in Ukraine</div></div>
-      <div><div class="lbl">On-site jobs</div><div class="v">+0.7 pp</div><div class="s">13.4% → 14.1%</div></div>
-      <div><div class="lbl">Europe, remote jobs</div><div class="v">−0.3 pp</div><div class="s">58.9% → 58.6%</div></div>
-      <div><div class="lbl">Engaged at work</div><div class="v">24 → 18%</div><div class="s">Gallup, 2019–21 vs 2023–25</div></div>
+      <div><div class="lbl">Job-related training, remote-capable workers</div><div class="v">+11.9 pp</div><div class="s">specific to Ukraine</div></div>
+      <div><div class="lbl">Engagement at work</div><div class="v">24 → 18%</div></div>
     </div>
     <p class="sub a">Commitment moved from the employer to one's own skills.</p>
   </section>
@@ -129,17 +128,17 @@
   <!-- LOVE -->
   <section class="card" data-p="pink">
     <div class="eyebrow a">02 · Relationships</div>
-    <h2 class="a">When the war began, people got married.</h2>
-    <div class="big pop"><span class="count" data-to="222890" data-dec="0">0</span></div>
-    <p class="lead a">marriages in 2022 — more than in 2021. Prenups fell from <b>19 to 7</b> per 1,000 marriages.</p>
-    <div class="src a">Ministry of Justice via Opendatabot · Part 2</div>
+    <h2 class="a">Marriages peaked in 2022.</h2>
+    <div class="big pop"><span class="count" data-to="41" data-dec="0">0</span></div>
+    <p class="lead a">divorces per 100 marriages in 2022. Divorce peaked two years later.</p>
+    <div class="src a">Civil registry and court data · Part 2</div>
   </section>
 
   <section class="card" data-p="pink">
     <div class="eyebrow a">02 · Relationships</div>
     <h2 class="a">Guess: in 2024, how many divorces per 100 marriages?</h2>
     <div class="choices a" data-answer="2"><button>About 40</button><button>About 60</button><button>About 94</button></div>
-    <div class="reveal">94 — almost one to one. In 2022 it was only 41: divorces were postponed, then peaked under the stress of a long war, and eased to 75 in 2025.</div>
+    <div class="reveal">94: 41 in 2022 → 94 in 2024 → 75 in 2025.</div>
   </section>
 
   <section class="card" data-p="pink">
@@ -147,32 +146,32 @@
     <h2 class="a" style="margin-bottom:24px">Commitment moved from children to the partner.</h2>
     <div class="stats a">
       <div><div class="lbl">Births</div><div class="v">−38%</div><div class="s">2021 → 2025</div></div>
-      <div><div class="lbl">Marriages</div><div class="v">−23%</div><div class="s">2021 → 2025</div></div>
-      <div><div class="lbl">Fertility rate</div><div class="v">~0.9</div><div class="s">EU: 1.38 (2023)</div></div>
-      <div><div class="lbl">“Гостинг” searches</div><div class="v">×3</div><div class="s">ghosting, 2022 → 2026</div></div>
+      <div><div class="lbl">Marriage rate</div><div class="v" style="font-size:22px">above the EU</div></div>
+      <div><div class="lbl">Divorce rate</div><div class="v" style="font-size:22px">twice the EU</div></div>
+      <div><div class="lbl">Fertility</div><div class="v" style="font-size:22px">a third below the EU</div></div>
     </div>
-    <div class="src a">State statistics; Eurostat; Google Trends · Part 2</div>
+    <div class="src a">Part 2</div>
   </section>
 
   <!-- HOBBIES -->
   <section class="card" data-p="aqua">
     <div class="eyebrow a">03 · Hobbies & learning</div>
-    <h2 class="a">Sport needs a place and a schedule. The war took both.</h2>
+    <h2 class="a">Place-bound sport fell far beyond the Polish trend.</h2>
     <div class="big pop">−<span class="count" data-to="33" data-dec="0">0</span><small>%</small></div>
-    <p class="lead a">search interest in sport and fitness in Ukraine, 2021 → 2025. In Poland it <b>rose 14%</b>.</p>
+    <p class="lead a">sport searches in Ukraine — <b>47 pp</b> beyond Poland.</p>
     <div class="src a">Google Trends, Ukraine vs Poland · Part 3</div>
   </section>
 
   <section class="card" data-p="aqua">
     <div class="eyebrow a">03 · Hobbies & learning</div>
-    <h2 class="a" style="margin-bottom:24px">Fewer started. More finished.</h2>
+    <h2 class="a" style="margin-bottom:24px">Fewer, but more committed.</h2>
     <div class="stats a">
-      <div><div class="lbl">Top risers (searches)</div><ol><li><span>1</span>Duolingo +139%</li><li><span>2</span>Prometheus +70%</li><li><span>3</span>Coursera +36%</li></ol></div>
-      <div><div class="lbl">Top fallers</div><ol><li><span>1</span>Courses −45%</li><li><span>2</span>Sport −33%</li></ol></div>
-      <div><div class="lbl">Course completion</div><div class="v">16 → 30%</div><div class="s">free courses, Prometheus</div></div>
-      <div><div class="lbl">Daily readers</div><div class="v">8 → 17%</div><div class="s">2020 → 2023</div></div>
+      <div><div class="lbl">Course searches</div><div class="v">−45%</div><div class="s">followed the common trend</div></div>
+      <div><div class="lbl">Sport searches</div><div class="v">−33%</div><div class="s">beyond Poland</div></div>
+      <div><div class="lbl">Course completion</div><div class="v">16 → 30%</div></div>
+      <div><div class="lbl">Daily reading</div><div class="v">8 → 17%</div></div>
     </div>
-    <div class="src a">Prometheus via DOU; Ukrainian Book Institute; Google Trends · Part 3</div>
+    <div class="src a">Google Trends; reading survey; Prometheus platform data · Part 3</div>
   </section>
 
   <!-- CIVIC -->
@@ -185,7 +184,7 @@
 
   <section class="card" data-p="coral">
     <div class="eyebrow a">04 · Civic life</div>
-    <h2 class="a">Parties lost their people.</h2>
+    <h2 class="a">Attachment to parties collapsed.</h2>
     <div class="big pop"><span class="count" data-to="10.2" data-dec="1">0</span><small>%</small></div>
     <p class="lead a">felt close to a political party in 2024, down from 42% in 2012. Europe: <b>about 46%</b>, unchanged.</p>
     <p class="sub a">Meanwhile petitions rose from 3.1% to 11.1%, and 1.8 million people donate to personal fundraising “jars”.</p>
@@ -198,9 +197,9 @@
       <div><div class="lbl">Gave or volunteered</div><div class="v">62%</div><div class="s">2025, down from 80–85%</div></div>
       <div><div class="lbl">Distrust foundations</div><div class="v">52%</div><div class="s">≈30% in 2022</div></div>
       <div><div class="lbl">Volunteered last month</div><div class="v">37 → 27%</div><div class="s">2022 → 2023, CAF</div></div>
-      <div><div class="lbl">Trust in people</div><div class="v">3.7/10</div><div class="s">flat since 2022</div></div>
+      <div><div class="lbl">Trust in people</div><div class="v">3.70/10</div><div class="s">3.72 in 2022</div></div>
     </div>
-    <p class="sub a">Helping became personal: relatives first cover the needs of “their” soldier.</p>
+    <p class="sub a">Relatives now first cover the needs of a specific soldier instead of donating to a foundation.</p>
   </section>
 
   <!-- SUMMARY -->
@@ -222,13 +221,12 @@
     <h2 class="a">Easy In, Easy Out: Is Long-Term Commitment Disappearing or Changing Form?</h2>
     <div class="stats a" style="margin-top:20px">
       <div><div class="lbl">Authors</div><ol><li>Anastasiia Mostova</li><li>Sukhinin Mykola</li><li>Skalska Mariia</li><li>Polunets Solomiia</li></ol></div>
-      <div><div class="lbl">Course</div><div class="v" style="font-size:19px">Sociology, KSE</div><div class="s">2026/2027</div></div>
     </div>
     <div class="cta a"><a class="primary" href="brief.html">Read the research →</a><button class="ghost" onclick="show(0)">Replay</button></div>
   </section>
 
   <div class="grain"></div>
-  <div class="foot"><span class="logo"><svg viewBox="0 0 24 24" fill="none" stroke="#121212" stroke-width="2.6" stroke-linecap="round"><path d="M5 9c4.5-1.5 9.5-1 14 1.6"/><path d="M6 12.6c3.8-1.1 7.8-.7 11.4 1.3"/><path d="M7 16c3-.8 6-.5 8.6 1"/></svg></span><span>COMMITMENT WRAPPED</span></div>
+  <div class="foot"><span></span><span>COMMITMENT WRAPPED</span></div>
 </div></div>
 <script>
 const P={lime:['#cdf564',['#ff4b4b','#9b8cff','#2bd9c4','#cdf564']],violet:['#b9a8ff',['#6a4ce2','#ff6ac1','#2f8cff','#9b8cff']],
