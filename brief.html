@@ -112,7 +112,16 @@
   <h2>Place-bound sport fell beyond Europe; learning followed the common trend</h2>
   <p>Sport searches fell by 33%, 47 percentage points beyond Poland. Course searches fell by 45%, but this followed the common trend. Those who kept learning did so in portable formats and finished courses more often: fewer, but more committed participants.</p>
   <figure>
-    <figcaption>Figure 3. Learning and reading in Ukraine: start → end, %</figcaption>
+    <figcaption>Figure 3a. Google search interest, Ukraine vs Poland, 2019–2025 (2021 = 100)</figcaption>
+    <div class="legend"><span><i style="background:var(--ua)"></i>Ukraine</span><span><i style="background:var(--eu)"></i>Poland (control)</span><span style="color:var(--muted)">shaded = full-scale war</span></div>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px">
+      <div><div style="font:700 13px Inter,Arial,sans-serif;margin:0 0 2px">Sport and fitness</div><div id="fig-trends-sport"></div></div>
+      <div><div style="font:700 13px Inter,Arial,sans-serif;margin:0 0 2px">Language and coding courses</div><div id="fig-trends-courses"></div></div>
+    </div>
+    <div class="note">Source: Google Trends, annual mean of monthly index, extracted 6 December 2026 (Part 3). Ukrainian and Russian spellings are summed for Ukraine (тренування/тренировки, фітнес/фитнес; курси/курсы англійської, програмування); Poland: trening, fitness; kurs angielskiego, kurs programowania. Each series is set to 100 in 2021; levels are not comparable between countries.</div>
+  </figure>
+  <figure>
+    <figcaption>Figure 3b. Learning and reading in Ukraine: start → end, %</figcaption>
     <div class="legend"><span><i class="dot" style="background:var(--ua)"></i>Ukraine</span><span style="color:var(--muted)">○ start → ● end</span></div>
     <div id="fig-hobbies"></div>
     <div class="note">Source: Part 3 (reading survey; Prometheus platform data).</div>
@@ -231,7 +240,19 @@ dumbbell('fig-work',[
 lines('fig-love',['2022','2024','2025'],[{name:'Divorces per 100 marriages',color:C.eu,v:[41,94,75]}],
   {min:0,max:100,ticks:[0,25,50,75,100],dots:true,h:260,xlabel:i=>['2022','2024','2025'][i],xname:i=>['2022','2024','2025'][i],fmt:v=>v,aria:'Divorces per 100 marriages in Ukraine, 2022, 2024, 2025'});
 
-/* Figure 3 hobbies */
+/* Figure 3a hobbies: Google Trends, Ukraine vs Poland (2021 = 100) */
+(function(){
+  const yrs=['2019','2020','2021','2022','2023','2024','2025'];
+  const idx=a=>a.map(v=>Math.round(v/a[2]*1000)/10);
+  const D={sport:{ua:[110.8,107.4,78.6,59.8,61.8,56.2,52.8],pl:[122.3,104.3,86.3,96.8,104.9,101.6,98.8]},
+           courses:{ua:[99.2,69.8,66.0,69.2,60.1,44.4,36.3],pl:[93.7,70.3,65.3,83.6,74.9,58.9,51.0]}};
+  for(const k of ['sport','courses']){
+    lines('fig-trends-'+k,yrs,[{name:'Ukraine',color:C.ua,v:idx(D[k].ua)},{name:'Poland',color:C.eu,v:idx(D[k].pl)}],
+      {min:40,max:160,ticks:[40,70,100,130,160],dots:true,w:420,h:280,shade:[[3,6]],xlabel:i=>i%2===0?yrs[i]:'',xname:i=>yrs[i],fmt:v=>v.toFixed(0),aria:'Search interest in '+k+', Ukraine vs Poland, 2021 = 100'});
+  }
+})();
+
+/* Figure 3b hobbies */
 dumbbell('fig-hobbies',[
   {label:'Daily reading',series:[{name:'Ukraine',color:C.ua,a:8,b:17}]},
   {label:'Course completion',series:[{name:'Ukraine',color:C.ua,a:16,b:30}]},
