@@ -1,0 +1,225 @@
+indicator,area,age,year,pct,n
+Legally married or in civil union,UA,15-29,2012,36.1,383
+Legally married or in civil union,UA,15-29,2023,35.1,302
+Legally married or in civil union,UA,30-44,2012,71.9,491
+Legally married or in civil union,UA,30-44,2023,66.0,597
+Legally married or in civil union,UA,45-59,2012,68.6,512
+Legally married or in civil union,UA,45-59,2023,62.6,636
+Legally married or in civil union,UA,60+,2012,54.0,694
+Legally married or in civil union,UA,60+,2023,51.8,1004
+Legally married or in civil union,EU10,15-29,2012,11.3,2898
+Legally married or in civil union,EU10,15-29,2023,9.0,2197
+Legally married or in civil union,EU10,30-44,2012,56.5,4630
+Legally married or in civil union,EU10,30-44,2023,50.5,3488
+Legally married or in civil union,EU10,45-59,2012,67.5,4861
+Legally married or in civil union,EU10,45-59,2023,61.8,4023
+Legally married or in civil union,EU10,60+,2012,63.1,5967
+Legally married or in civil union,EU10,60+,2023,62.1,5827
+Legally divorced or separated (current status),UA,15-29,2012,3.4,383
+Legally divorced or separated (current status),UA,15-29,2023,2.5,302
+Legally divorced or separated (current status),UA,30-44,2012,14.1,491
+Legally divorced or separated (current status),UA,30-44,2023,13.9,597
+Legally divorced or separated (current status),UA,45-59,2012,17.0,512
+Legally divorced or separated (current status),UA,45-59,2023,17.2,636
+Legally divorced or separated (current status),UA,60+,2012,7.0,694
+Legally divorced or separated (current status),UA,60+,2023,11.2,1004
+Legally divorced or separated (current status),EU10,15-29,2012,0.7,2898
+Legally divorced or separated (current status),EU10,15-29,2023,1.1,2197
+Legally divorced or separated (current status),EU10,30-44,2012,8.6,4630
+Legally divorced or separated (current status),EU10,30-44,2023,6.1,3488
+Legally divorced or separated (current status),EU10,45-59,2012,15.8,4861
+Legally divorced or separated (current status),EU10,45-59,2023,15.7,4023
+Legally divorced or separated (current status),EU10,60+,2012,9.9,5967
+Legally divorced or separated (current status),EU10,60+,2023,12.7,5827
+Never married,UA,15-29,2012,60.5,383
+Never married,UA,15-29,2023,61.4,302
+Never married,UA,30-44,2012,12.3,491
+Never married,UA,30-44,2023,18.7,597
+Never married,UA,45-59,2012,4.1,512
+Never married,UA,45-59,2023,13.2,636
+Never married,UA,60+,2012,2.4,694
+Never married,UA,60+,2023,11.0,1004
+Never married,EU10,15-29,2012,87.9,2898
+Never married,EU10,15-29,2023,89.8,2197
+Never married,EU10,30-44,2012,34.6,4630
+Never married,EU10,30-44,2023,43.1,3488
+Never married,EU10,45-59,2012,13.8,4861
+Never married,EU10,45-59,2023,20.7,4023
+Never married,EU10,60+,2012,5.4,5967
+Never married,EU10,60+,2023,7.0,5827
+Lives with a partner,UA,15-29,2012,43.3,383
+Lives with a partner,UA,15-29,2023,33.6,302
+Lives with a partner,UA,30-44,2012,79.6,491
+Lives with a partner,UA,30-44,2023,67.6,597
+Lives with a partner,UA,45-59,2012,70.3,512
+Lives with a partner,UA,45-59,2023,65.0,636
+Lives with a partner,UA,60+,2012,56.1,694
+Lives with a partner,UA,60+,2023,52.5,1004
+Lives with a partner,EU10,15-29,2012,28.3,2898
+Lives with a partner,EU10,15-29,2023,23.9,2197
+Lives with a partner,EU10,30-44,2012,73.6,4630
+Lives with a partner,EU10,30-44,2023,73.7,3488
+Lives with a partner,EU10,45-59,2012,74.4,4861
+Lives with a partner,EU10,45-59,2023,73.9,4023
+Lives with a partner,EU10,60+,2012,64.6,5967
+Lives with a partner,EU10,60+,2023,65.6,5827
+Lives with a partner without marriage,UA,15-29,2012,7.9,383
+Lives with a partner without marriage,UA,15-29,2023,7.2,302
+Lives with a partner without marriage,UA,30-44,2012,9.8,491
+Lives with a partner without marriage,UA,30-44,2023,8.5,597
+Lives with a partner without marriage,UA,45-59,2012,3.4,512
+Lives with a partner without marriage,UA,45-59,2023,4.9,636
+Lives with a partner without marriage,UA,60+,2012,2.6,694
+Lives with a partner without marriage,UA,60+,2023,2.6,1004
+Lives with a partner without marriage,EU10,15-29,2012,17.9,2898
+Lives with a partner without marriage,EU10,15-29,2023,16.1,2197
+Lives with a partner without marriage,EU10,30-44,2012,19.3,4630
+Lives with a partner without marriage,EU10,30-44,2023,26.1,3488
+Lives with a partner without marriage,EU10,45-59,2012,8.9,4861
+Lives with a partner without marriage,EU10,45-59,2023,14.9,4023
+Lives with a partner without marriage,EU10,60+,2012,3.4,5967
+Lives with a partner without marriage,EU10,60+,2023,5.4,5827
+Unmarried among those living with a partner,UA,15-29,2012,19.6,183
+Unmarried among those living with a partner,UA,15-29,2023,21.3,96
+Unmarried among those living with a partner,UA,30-44,2012,13.4,373
+Unmarried among those living with a partner,UA,30-44,2023,12.6,347
+Unmarried among those living with a partner,UA,45-59,2012,4.8,320
+Unmarried among those living with a partner,UA,45-59,2023,8.8,349
+Unmarried among those living with a partner,UA,60+,2012,5.2,312
+Unmarried among those living with a partner,UA,60+,2023,5.5,396
+Unmarried among those living with a partner,EU10,15-29,2012,63.1,884
+Unmarried among those living with a partner,EU10,15-29,2023,68.1,576
+Unmarried among those living with a partner,EU10,30-44,2012,26.4,3224
+Unmarried among those living with a partner,EU10,30-44,2023,35.6,2589
+Unmarried among those living with a partner,EU10,45-59,2012,12.3,3368
+Unmarried among those living with a partner,EU10,45-59,2023,20.4,2929
+Unmarried among those living with a partner,EU10,60+,2012,5.5,3466
+Unmarried among those living with a partner,EU10,60+,2023,8.4,3632
+"Married, not living with spouse",UA,15-29,2012,1.8,153
+"Married, not living with spouse",UA,15-29,2023,24.8,111
+"Married, not living with spouse",UA,30-44,2012,1.6,334
+"Married, not living with spouse",UA,30-44,2023,9.6,356
+"Married, not living with spouse",UA,45-59,2012,1.7,312
+"Married, not living with spouse",UA,45-59,2023,4.0,339
+"Married, not living with spouse",UA,60+,2012,0.9,301
+"Married, not living with spouse",UA,60+,2023,3.4,401
+"Married, not living with spouse",EU10,15-29,2012,3.2,353
+"Married, not living with spouse",EU10,15-29,2023,6.9,226
+"Married, not living with spouse",EU10,30-44,2012,2.1,2497
+"Married, not living with spouse",EU10,30-44,2023,2.5,1829
+"Married, not living with spouse",EU10,45-59,2012,2.3,3062
+"Married, not living with spouse",EU10,45-59,2023,2.5,2468
+"Married, not living with spouse",EU10,60+,2012,2.7,3425
+"Married, not living with spouse",EU10,60+,2023,2.6,3466
+Lives with a partner: women,UA,15-29,2012,56.1,227
+Lives with a partner: women,UA,15-29,2023,44.5,177
+Lives with a partner: women,UA,30-44,2012,79.7,295
+Lives with a partner: women,UA,30-44,2023,67.9,384
+Lives with a partner: women,UA,45-59,2012,63.9,326
+Lives with a partner: women,UA,45-59,2023,61.4,401
+Lives with a partner: women,UA,60+,2012,43.3,474
+Lives with a partner: women,UA,60+,2023,40.4,682
+Lives with a partner: women,EU10,15-29,2012,32.4,1482
+Lives with a partner: women,EU10,15-29,2023,29.2,1120
+Lives with a partner: women,EU10,30-44,2012,75.4,2427
+Lives with a partner: women,EU10,30-44,2023,76.6,1872
+Lives with a partner: women,EU10,45-59,2012,71.0,2577
+Lives with a partner: women,EU10,45-59,2023,72.1,2125
+Lives with a partner: women,EU10,60+,2012,53.2,3287
+Lives with a partner: women,EU10,60+,2023,56.2,3093
+Lives with a partner: men,UA,15-29,2012,31.3,156
+Lives with a partner: men,UA,15-29,2023,19.6,125
+Lives with a partner: men,UA,30-44,2012,79.6,196
+Lives with a partner: men,UA,30-44,2023,67.1,213
+Lives with a partner: men,UA,45-59,2012,78.4,186
+Lives with a partner: men,UA,45-59,2023,71.4,235
+Lives with a partner: men,UA,60+,2012,77.1,220
+Lives with a partner: men,UA,60+,2023,74.5,322
+Lives with a partner: men,EU10,15-29,2012,24.4,1416
+Lives with a partner: men,EU10,15-29,2023,18.7,1077
+Lives with a partner: men,EU10,30-44,2012,71.7,2203
+Lives with a partner: men,EU10,30-44,2023,70.9,1616
+Lives with a partner: men,EU10,45-59,2012,78.2,2284
+Lives with a partner: men,EU10,45-59,2023,75.8,1898
+Lives with a partner: men,EU10,60+,2012,78.5,2680
+Lives with a partner: men,EU10,60+,2023,76.4,2734
+"Never married, ages 18-44",UA,15-29,2012,60.5,383
+"Never married, ages 18-44",UA,15-29,2023,61.4,302
+"Never married, ages 18-44",UA,30-44,2012,12.3,491
+"Never married, ages 18-44",UA,30-44,2023,18.7,597
+"Never married, ages 18-44",UA,45-59,2012,,0
+"Never married, ages 18-44",UA,45-59,2023,,0
+"Never married, ages 18-44",UA,60+,2012,,0
+"Never married, ages 18-44",UA,60+,2023,,0
+"Never married, ages 18-44",EU10,15-29,2012,87.9,2898
+"Never married, ages 18-44",EU10,15-29,2023,89.8,2197
+"Never married, ages 18-44",EU10,30-44,2012,34.6,4630
+"Never married, ages 18-44",EU10,30-44,2023,43.1,3488
+"Never married, ages 18-44",EU10,45-59,2012,,0
+"Never married, ages 18-44",EU10,45-59,2023,,0
+"Never married, ages 18-44",EU10,60+,2012,,0
+"Never married, ages 18-44",EU10,60+,2023,,0
+Ever lived with a partner without being married,UA,15-29,2012,18.9,355
+Ever lived with a partner without being married,UA,15-29,2023,13.5,286
+Ever lived with a partner without being married,UA,30-44,2012,27.6,450
+Ever lived with a partner without being married,UA,30-44,2023,26.0,558
+Ever lived with a partner without being married,UA,45-59,2012,23.9,500
+Ever lived with a partner without being married,UA,45-59,2023,31.8,619
+Ever lived with a partner without being married,UA,60+,2012,26.8,688
+Ever lived with a partner without being married,UA,60+,2023,28.0,989
+Ever lived with a partner without being married,EU10,15-29,2012,19.3,2351
+Ever lived with a partner without being married,EU10,15-29,2023,19.0,1662
+Ever lived with a partner without being married,EU10,30-44,2012,47.0,3805
+Ever lived with a partner without being married,EU10,30-44,2023,54.4,2579
+Ever lived with a partner without being married,EU10,45-59,2012,37.0,4455
+Ever lived with a partner without being married,EU10,45-59,2023,50.7,3377
+Ever lived with a partner without being married,EU10,60+,2012,18.6,5789
+Ever lived with a partner without being married,EU10,60+,2023,28.1,5406
+Ever divorced (among the ever married),UA,15-29,2012,9.9,169
+Ever divorced (among the ever married),UA,15-29,2023,7.4,128
+Ever divorced (among the ever married),UA,30-44,2012,23.9,428
+Ever divorced (among the ever married),UA,30-44,2023,25.3,465
+Ever divorced (among the ever married),UA,45-59,2012,27.0,482
+Ever divorced (among the ever married),UA,45-59,2023,31.6,538
+Ever divorced (among the ever married),UA,60+,2012,13.7,667
+Ever divorced (among the ever married),UA,60+,2023,20.3,874
+Ever divorced (among the ever married),EU10,15-29,2012,5.5,373
+Ever divorced (among the ever married),EU10,15-29,2023,9.0,251
+Ever divorced (among the ever married),EU10,30-44,2012,16.5,2956
+Ever divorced (among the ever married),EU10,30-44,2023,14.1,2046
+Ever divorced (among the ever married),EU10,45-59,2012,25.6,4066
+Ever divorced (among the ever married),EU10,45-59,2023,28.7,3172
+Ever divorced (among the ever married),EU10,60+,2012,16.6,5564
+Ever divorced (among the ever married),EU10,60+,2023,23.0,5340
+"Meets friends, relatives or colleagues weekly or more",UA,15-29,2012,63.4,439
+"Meets friends, relatives or colleagues weekly or more",UA,15-29,2023,64.1,352
+"Meets friends, relatives or colleagues weekly or more",UA,30-44,2012,49.6,485
+"Meets friends, relatives or colleagues weekly or more",UA,30-44,2023,50.5,596
+"Meets friends, relatives or colleagues weekly or more",UA,45-59,2012,36.9,504
+"Meets friends, relatives or colleagues weekly or more",UA,45-59,2023,46.6,646
+"Meets friends, relatives or colleagues weekly or more",UA,60+,2012,41.8,679
+"Meets friends, relatives or colleagues weekly or more",UA,60+,2023,43.3,1002
+"Meets friends, relatives or colleagues weekly or more",EU10,15-29,2012,81.5,3467
+"Meets friends, relatives or colleagues weekly or more",EU10,15-29,2023,77.6,2614
+"Meets friends, relatives or colleagues weekly or more",EU10,30-44,2012,62.0,4665
+"Meets friends, relatives or colleagues weekly or more",EU10,30-44,2023,63.4,3508
+"Meets friends, relatives or colleagues weekly or more",EU10,45-59,2012,57.3,4893
+"Meets friends, relatives or colleagues weekly or more",EU10,45-59,2023,59.9,4037
+"Meets friends, relatives or colleagues weekly or more",EU10,60+,2012,57.2,5986
+"Meets friends, relatives or colleagues weekly or more",EU10,60+,2023,55.7,5843
+No one to discuss intimate matters with,UA,15-29,2012,5.9,428
+No one to discuss intimate matters with,UA,15-29,2023,4.1,358
+No one to discuss intimate matters with,UA,30-44,2012,4.7,487
+No one to discuss intimate matters with,UA,30-44,2023,5.8,599
+No one to discuss intimate matters with,UA,45-59,2012,6.2,489
+No one to discuss intimate matters with,UA,45-59,2023,6.8,643
+No one to discuss intimate matters with,UA,60+,2012,7.7,661
+No one to discuss intimate matters with,UA,60+,2023,10.7,1005
+No one to discuss intimate matters with,EU10,15-29,2012,1.0,3448
+No one to discuss intimate matters with,EU10,15-29,2023,2.0,2610
+No one to discuss intimate matters with,EU10,30-44,2012,1.7,4643
+No one to discuss intimate matters with,EU10,30-44,2023,1.9,3499
+No one to discuss intimate matters with,EU10,45-59,2012,2.6,4873
+No one to discuss intimate matters with,EU10,45-59,2023,3.0,4025
+No one to discuss intimate matters with,EU10,60+,2012,5.6,5936
+No one to discuss intimate matters with,EU10,60+,2023,5.4,5823

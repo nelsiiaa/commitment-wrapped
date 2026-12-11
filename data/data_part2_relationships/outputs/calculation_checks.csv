@@ -1,0 +1,83 @@
+﻿section,claim,value_in_doc,inputs,formula,recomputed,recomputed_rounded,match,note,source
+Divorce ratio (table + chart),"Divorces per 100 marriages, 2021",57,divorces=121400; marriages=214013,divorces/marriages*100,56.7255,57.0,yes,Divorce totals 2021-2023 are approximate (secondary sources),Opendatabot; BBC Ukraine; Slovo i Dilo
+Divorce ratio (table + chart),"Divorces per 100 marriages, 2022",41,divorces=91000; marriages=222890,divorces/marriages*100,40.8273,41.0,yes,Divorce totals 2021-2023 are approximate (secondary sources),Opendatabot; BBC Ukraine; Slovo i Dilo
+Divorce ratio (table + chart),"Divorces per 100 marriages, 2023",69,divorces=128000; marriages=186051,divorces/marriages*100,68.7983,69.0,yes,Divorce totals 2021-2023 are approximate (secondary sources),Opendatabot; BBC Ukraine; Slovo i Dilo
+Divorce ratio (table + chart),"Divorces per 100 marriages, 2024",94,divorces=141800; marriages=150210,divorces/marriages*100,94.4012,94.0,yes,,Opendatabot; BBC Ukraine; Slovo i Dilo
+Divorce ratio (table + chart),"Divorces per 100 marriages, 2025",75,divorces=124785; marriages=165587,divorces/marriages*100,75.3592,75.0,yes,,Opendatabot; BBC Ukraine; Slovo i Dilo
+"Marriages, divorces and births","Prenups per 1,000 marriages, 2019",11.4,prenups=2709; marriages=237858,prenups/marriages*1000,11.3891,11.4,yes,,Opendatabot (notary data)
+"Marriages, divorces and births","Prenups per 1,000 marriages, 2020",16.6,prenups=2796; marriages=167974,prenups/marriages*1000,16.6454,16.6,yes,,Opendatabot (notary data)
+"Marriages, divorces and births","Prenups per 1,000 marriages, 2021",19.2,prenups=4099; marriages=214013,prenups/marriages*1000,19.153,19.2,yes,,Opendatabot (notary data)
+"Marriages, divorces and births","Prenups per 1,000 marriages, 2022",7.1,prenups=1593; marriages=222890,prenups/marriages*1000,7.147,7.1,yes,,Opendatabot (notary data)
+"Marriages, divorces and births","Prenups per 1,000 marriages, 2023",13.9,prenups=2586; marriages=186051,prenups/marriages*1000,13.8994,13.9,yes,,Opendatabot (notary data)
+"Marriages, divorces and births","Prenups per 1,000 marriages, 2024",18.4,prenups=2762; marriages=150210,prenups/marriages*1000,18.3876,18.4,yes,,Opendatabot (notary data)
+"Marriages, divorces and births","Prenups per 1,000 marriages, 2025",16.7,prenups=2773; marriages=165587,prenups/marriages*1000,16.7465,16.7,yes,,Opendatabot (notary data)
+"Marriages, divorces and births",Marriages 2022 vs 2021 (%),4,222890; 214013,(2022/2021-1)*100,4.1479,4.0,yes,,
+"Marriages, divorces and births",Marriages 2025 vs 2024 (%),10,165587; 150210,(2025/2024-1)*100,10.237,10.0,yes,,
+"Marriages, divorces and births",Total divorces 2025 vs 2024 (%),-12,124785; 141800,(2025/2024-1)*100,-11.9993,-12.0,yes,,
+"Marriages, divorces and births",Births 2025 vs 2021 (%),-38,168778; 273772,(2025/2021-1)*100,-38.3509,-38.0,yes,,
+"Marriages, divorces and births",Marriages 2025 vs 2021 (%),-23,165587; 214013,(2025/2021-1)*100,-22.6276,-23.0,yes,,
+"Marriages, divorces and births",Marriages 2019 vs 2013 (%),-22,237858; 304232,(2019/2013-1)*100,-21.8169,-22.0,yes,,
+"Marriages, divorces and births","Marriages 2024 vs 2022, ""about 30%"" swing",-30,150210; 222890,(2024/2022-1)*100,-32.608,-30.0,yes,"Doc says ""about 30%""; exact is -32.6%, rounds to -30 at nearest 10",
+Data caveats,Court share of divorces 2025 (%),79,court=98503; total=124785,court/total*100,78.9382,79.0,yes,,
+Data caveats,"Registry divorces understate total (x-fold), 2025",4.75,total=124785; registry=26282,total/registry,4.7479,4.75,yes,"Doc says ""four- to five-fold""",
+Divorce ratio,Registry divorces 2025 vs 2024 (%),-23,26282; 34290,(2025/2024-1)*100,-23.3537,-23.0,yes,,
+Divorce ratio,Court divorces 2025 vs 2024 (%),-8,court2025=98503; court2024=107510 (=141800-34290),(2025/2024-1)*100,-8.3778,-8.0,yes,"Corrected from -9% (source text); 2024 court total is derived (141,800 - 34,290) and approximate",
+Data caveats,Kyiv marriages 2025 vs 2024 (x-fold),1.8,Kyiv 2025=37898; Kyiv 2024=20800,2025/2024,1.822,1.8,yes,,Opendatabot; Kyiv Post
+Ukraine compared with Europe,"Marriages per 1,000, Ukraine 2025",5.3,count=165587; population 31.1-31.5 million,count/population*1000,5.3243,5.3,yes,Range 5.26-5.32 across population estimates,"Population: Interfax, UNN"
+Ukraine compared with Europe,"Divorces per 1,000, Ukraine 2025",4.0,count=124785; population 31.1-31.5 million,count/population*1000,4.0124,4.0,yes,Range 3.96-4.01 across population estimates,"Population: Interfax, UNN"
+Ukraine compared with Europe,"Divorces per 1,000, Ukraine 2024",4.6,count=141800; population 31.1-31.5 million,count/population*1000,4.5595,4.6,yes,"Range 4.50-4.56 across population estimates; doc value uses 31.1M end, at 31.5M it is 4.5","Population: Interfax, UNN"
+Ukraine compared with Europe,EU divorces per 100 marriages (2023),50,divorce rate 2.0; marriage rate 4.0,2.0/4.0*100,50.0,50.0,yes,,Eurostat
+Ukraine compared with Europe,Ukraine divorce rate vs EU (x),2,4.0; 2.0,UA/EU,2.0,2.0,yes,,
+Ukraine compared with Europe,"Ukraine fertility below EU, ""about a third"" (%)",-35,UA ~0.9; EU 1.38,(0.9/1.38-1)*100,-34.7826,-35.0,yes,Ukraine TFR 0.9 is an estimate,Forbes Ukraine; Eurostat
+Ukraine compared with Europe,"COVID marriage dip 2019-2020, Ukraine (%)",-29,167974; 237858,(2020/2019-1)*100,-29.3806,-29.0,yes,,
+Ukraine compared with Europe,"COVID marriage dip 2019-2020, EU (%)",-26,rate 3.2; rate 4.3,(3.2/4.3-1)*100,-25.5814,-26.0,yes,Corrected from -25%,Eurostat
+Google Trends export 1 (5 terms),Ghosting yearly average 2022,9,monthly values 2022,mean,8.9167,9.0,yes,,
+Google Trends export 1 (5 terms),Ghosting yearly average 2026 (Jan-Nov),27,monthly values Jan-Nov 2026,mean,27.0909,27.0,yes,,
+Google Trends export 1 (5 terms),"Ghosting growth (x), ""tripled""",3,2026 avg / 2022 avg,ratio,3.0382,3.0,yes,,
+Google Trends export 1 (5 terms),Dating yearly average 2022,36,monthly values,mean,35.9167,36.0,yes,,
+Google Trends export 1 (5 terms),Dating yearly average 2026 (Jan-Nov),50,monthly values,mean,50.3636,50.0,yes,,
+Google Trends export 1 (5 terms),Dating growth 2022-2026 (%),40,2026 avg / 2022 avg,(ratio-1)*100,40.2236,40.0,yes,,
+Google Trends export 1 (5 terms),Online divorce yearly average 2023,56,monthly values,mean,55.6667,56.0,yes,,
+Google Trends export 1 (5 terms),Online divorce yearly average 2026 (Jan-Nov),43,monthly values,mean,42.6364,43.0,yes,,
+Google Trends export 1 (5 terms),Online divorce peak (Oct 2022),87,monthly max,max,87,87,yes,,
+Google Trends export 1 (5 terms),Online marriage peak (Sep 2024),100,monthly max,max,100,100,yes,,
+Google Trends export 1 (5 terms),"Online marriage 2022 avg vs Dec 2021 (x), ""tripled""",3,2022 avg / Dec 2021 value (14),ratio,2.7619,3.0,yes,"2.8x; ""tripled"" is approximate",
+Google Trends export 1 (5 terms),Situationship maximum,19,monthly max,max,19,19,yes,,
+Google Trends export 1 (5 terms),"Situationship zero in ""more than half"" of months (%)",57,share of months =0,count/total*100,56.6667,57.0,yes,"34 of 60 months; wording corrected from ""about half""",
+Google Trends export 1 (5 terms),"Highest monthly correlation between any two terms, ""no pair above 0.3""",0.3,monthly series Dec 2021-Nov 2026,max pairwise Pearson r,0.3013,0.3,yes,Highest is dating vs online marriage; at 0.30 it equals the threshold,
+Google Trends export 2 (3 terms),"Yearly average ""шлюб"" 2022",34,monthly values,mean,33.6667,34.0,yes,,
+Google Trends export 2 (3 terms),"Yearly average ""шлюб"" 2023",52,monthly values,mean,52.4167,52.0,yes,,
+Google Trends export 2 (3 terms),"Yearly average ""шлюб"" 2024",53,monthly values,mean,53.3333,53.0,yes,,
+Google Trends export 2 (3 terms),"Yearly average ""шлюб"" 2025",58,monthly values,mean,58.25,58.0,yes,,
+Google Trends export 2 (3 terms),"Yearly average ""шлюб"" 2026 (Jan-Nov)",63,monthly values,mean,63.0909,63.0,yes,,
+Google Trends export 2 (3 terms),"Yearly average ""розлучення"" 2022",30,monthly values,mean,30.25,30.0,yes,,
+Google Trends export 2 (3 terms),"Yearly average ""розлучення"" 2023",46,monthly values,mean,45.6667,46.0,yes,,
+Google Trends export 2 (3 terms),"Yearly average ""розлучення"" 2024",46,monthly values,mean,46.3333,46.0,yes,,
+Google Trends export 2 (3 terms),"Yearly average ""розлучення"" 2025",51,monthly values,mean,50.5,50.0,yes,Exactly 50.5 for divorce 2025; doc rounds half up to 51,
+Google Trends export 2 (3 terms),"Yearly average ""розлучення"" 2026 (Jan-Nov)",52,monthly values,mean,51.5455,52.0,yes,,
+Google Trends export 2 (3 terms),"Yearly average ""стосунки"" 2022",30,monthly values,mean,30.0,30.0,yes,,
+Google Trends export 2 (3 terms),"Yearly average ""стосунки"" 2023",41,monthly values,mean,41.0,41.0,yes,,
+Google Trends export 2 (3 terms),"Yearly average ""стосунки"" 2024",37,monthly values,mean,36.75,37.0,yes,,
+Google Trends export 2 (3 terms),"Yearly average ""стосунки"" 2025",34,monthly values,mean,33.75,34.0,yes,,
+Google Trends export 2 (3 terms),"Yearly average ""стосунки"" 2026 (Jan-Nov)",37,monthly values,mean,36.8182,37.0,yes,,
+Google Trends export 2 (3 terms),Marriage searches 2022-2025 (%) / chart index 173,73,yearly averages,(2025/2022-1)*100,73.0198,73.0,yes,,
+Google Trends export 2 (3 terms),Divorce searches 2022-2025 (%) / chart index 167,67,yearly averages,(2025/2022-1)*100,66.9421,67.0,yes,,
+Google Trends export 2 (3 terms),Registered marriages 2022-2025 (%) / chart index 74,-26,165587; 222890,(2025/2022-1)*100,-25.7091,-26.0,yes,,
+Google Trends export 2 (3 terms),Registered divorces 2022-2025 (%) / chart index 137,37,124785; 91000,(2025/2022-1)*100,37.1264,37.0,yes,,
+Google Trends export 2 (3 terms),"Yearly marriage searches vs registered marriages, r (n=4)",-0.88,2022-2025,Pearson r,-0.8842,-0.88,yes,Only 4 points: not statistically reliable,
+Google Trends export 2 (3 terms),"Yearly marriage searches vs registered divorces, r (n=4)",0.87,2022-2025,Pearson r,0.8701,0.87,yes,Only 4 points: not statistically reliable,
+Google Trends export 2 (3 terms),"Monthly correlation, marriage vs divorce searches",0.56,Dec 2021-Nov 2026,Pearson r,0.5557,0.56,yes,,
+Google Trends export 2 (3 terms),"""Стосунки"" June-August average, ""about 23-24""",23.7,monthly values by calendar month,"mean of Jun, Jul, Aug means",23.7333,23.7,yes,"Jun 24.0, Jul 22.8, Aug 24.4",
+Google Trends export 2 (3 terms),"""Стосунки"" February average",49,all Februaries,mean,49.2,49.0,yes,,
+Difference in change vs EU-27 (2021->2023),"Ukraine marriages per 1,000, 2021",5.6,"214,013 / 38.0 million",count/pop*1000,5.6319,5.6,yes,"population on government-controlled territory, approximate",Texty (2024)
+Difference in change vs EU-27 (2021->2023),"Ukraine marriages per 1,000, 2023",5.9,"186,051 / 31.5 million",count/pop*1000,5.9064,5.9,yes,,Texty (2024)
+Difference in change vs EU-27 (2021->2023),"Difference in change, marriages per 1,000",0.2,UA 5.6->5.9; EU 3.9->4.0,(UA23-UA21)-(EU23-EU21),0.2,0.2,yes,,Eurostat
+Difference in change vs EU-27 (2021->2023),"Ukraine divorces per 1,000, 2021",3.2,"121,400 / 38.0 million",count/pop*1000,3.1947,3.2,yes,2021 total approximate,
+Difference in change vs EU-27 (2021->2023),"Ukraine divorces per 1,000, 2023",4.1,"128,000 / 31.5 million",count/pop*1000,4.0635,4.1,yes,2023 total approximate,
+Difference in change vs EU-27 (2021->2023),"Difference in change, divorces per 1,000",0.6,UA 3.2->4.1; EU 1.7->2.0,(UA23-UA21)-(EU23-EU21),0.6,0.6,yes,EU 2023 rate partly estimated by Eurostat,Eurostat
+Difference in change vs EU-27 (2021->2023),"EU divorces per 100 marriages, 2021",44,1.7; 3.9,1.7/3.9*100,43.5897,44.0,yes,,Eurostat
+Difference in change vs EU-27 (2021->2023),"EU divorces per 100 marriages, 2022",38,1.6; 4.2,1.6/4.2*100,38.0952,38.0,yes,,Eurostat
+Difference in change vs EU-27 (2021->2023),"Difference in change, divorces per 100 marriages 2021->2023",6,UA 57->69; EU 44->50,(69-57)-(50-44),6,6,yes,,
+Difference in change vs EU-27 (2021->2023),"Difference in change, divorces per 100 marriages 2021->2022",-10,UA 57->41; EU 44->38,(41-57)-(38-44),-10,-10,yes,,
+Difference in change vs EU-27 (2021->2023),"Difference in change, total fertility rate (World Bank)",-0.02,UA 1.148->0.977; EU 1.53->1.38,(UA23-UA21)-(EU23-EU21),-0.021,-0.02,yes,"Ukrainian national estimates for 2023 are lower (0.7-0.9), giving -0.10 to -0.30",World Bank via FRED; Eurostat
+Difference in change vs EU-27 (2021->2023),"COVID dip difference, 2019->2020 (pp)",-4,UA -29.4%; EU -25.6%,UA-EU,-3.8,-4.0,yes,,
