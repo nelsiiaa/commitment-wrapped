@@ -178,7 +178,7 @@ Presentation design and layout rules (strictly anti-AI aesthetic):
 - The team review found inconsistencies that the AI then fixed in the shared parts: the general hypotheses H1–H3 clashed with part hypotheses such as H1.1 (renamed G1–G3), two different reports were both cited as «OECD, 2025» (now 2025a and 2025b), and the paper's title still promised «global trends».
 - Several source websites block automated access, so the AI could not read their dates; those entries say «n.d.» until the author adds the date. Two titles from thepage.ua were translated from the page address because the page itself could not be opened.
 - On the slides, the first phone screenshots were cut off inside the frame and two quiz cards were captured mid-animation; both were re-captured.
-- Noticed while writing this log: in the unified paper the AI removed the phrase «built on ess_participation.R from Part 4» from Part 1, assuming that Part 4 had no such script. The script did exist: the AI wrote it in Chat A for the October version of Part 4. *[to be restored, or confirmed with Solomiia]*
+- Noticed while writing this log: in the unified paper the AI removed the phrase «built on ess_participation.R from Part 4» from Part 1, assuming that Part 4 had no such script. The script did exist: the AI wrote it in Chat A for the October version of Part 4.
 
 ## 4. One claim I checked
 
@@ -187,5 +187,3 @@ Presentation design and layout rules (strictly anti-AI aesthetic):
 **Source checked against:** a note on the Ukrainian ESS by an author at the University of Bergen (12 January 2026): [ESS-notat_Ukraine_12.01.26.pdf](https://ekstern.filer.uib.no/svf/ess/ESS-notat_Ukraine_12.01.26.pdf). Also the ESS round 11 survey specification, which sets the official fieldwork window as 1 February – 31 December 2023: [ESS11 survey specification](https://www.europeansocialsurvey.org/sites/default/files/2023-06/ESS11_survey_specification.pdf).
 
 **Result:** the first draft was wrong, and the Part 1 date is correct. The note says that fieldwork in Ukraine ran from April to June 2024 and finished in July 2024, which is outside the official 2023 window. The Introduction and Part 4 now say "round 11, labelled 2023; fieldwork in Ukraine 30 April – 3 July 2024", the exact dates also used in Part 1.
-
-*[open both links yourself before submitting, so that the check is your own]*
