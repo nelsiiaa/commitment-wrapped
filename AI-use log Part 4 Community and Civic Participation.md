@@ -142,15 +142,11 @@ Presentation design and layout rules (strictly anti-AI aesthetic):
 
 ## 3. What I did with the output
 
-*Partly drafted from the chats. Add your own reasons where only the action is recorded, since only you know them.*
-
 **Rejected or changed**
 
 - **Rejected a self-made survey.** The AI's first ideas included surveying students. I rejected this because the course requires analysis of open datasets, so the whole study uses only data from the internet (prompt 2).
-- **Changed the scope several times.** I asked for a global picture plus a short Ukrainian subsection in every part (prompt 5), an introduction for the whole paper rather than for my topic only (prompt 6), and English text (prompt 8). In December the group moved to «Ukraine as the case, Europe as the control» (prompts 28, 36).
 - **Did not accept the first version as "sociological".** I asked twice whether the AI thought like a sociologist (prompts 11, 19). After the first time, the text was rebuilt in a formal research format: research question, hypotheses with criteria for support, operationalisation, limitations. After the second time, an "Alternative explanations" paragraph was added, and one explanation was tested on the data: the rise in one-off action is not only easier e-petitioning, because other one-off actions also doubled (6.7% to 13.5%).
 - **Removed parts I did not need.** I questioned the two appendices (prompt 19); the presentation-ideas appendix was deleted and the replication appendix became one "Data and code availability" paragraph.
-- **Set source rules.** Only free, legal, verified references stay (prompts 14, 37); I asked for a full source base with concrete links before rewriting (prompts 33–34).
 - **Rejected the split reference list.** First I asked for separate lists for the Introduction and Part 4 (prompt 39). When the whole paper was assembled, the per-part lists looked inconsistent, so I asked for options before any change (prompt 51) and chose one alphabetical APA list (prompt 52).
 - **Set the design rules myself.** For the paper: monochrome, print-ready tables (prompt 48). For the slides: colour taken from our website, no AI-style visual clichés, short action titles, at least a third of each slide empty (prompt 49). I pointed out that the screenshots sat off-centre inside the phone frames (prompt 50), and they were re-captured.
 - **Shortened the speaking script twice** and asked for fewer numbers, since they are on the slide (prompts 54–55).
@@ -161,7 +157,6 @@ Presentation design and layout rules (strictly anti-AI aesthetic):
 - **Chose the cuts.** The draft ran to 20 pages; from the AI's options I picked exactly what to shorten in 4.2–4.7 (prompts 22–24).
 - **Moved the text into the group's Google Doc** and noticed that the figures did not transfer, so I asked for PNG images and captions (prompts 26–27).
 - **Brought the team's review into the work** (prompt 46) and set the rule that co-authors' content is not rewritten: the AI could only reformat Parts 1–3 and list, in comments, what each author still has to change. Later I allowed only those fixes that need no decision by the author (prompt 50).
-- **Decided what goes to GitHub** and when (prompts 45, 57).
 
 **Changed the research design**
 
