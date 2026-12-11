@@ -178,7 +178,7 @@ Presentation design and layout rules (strictly anti-AI aesthetic):
 - The team review found inconsistencies that the AI then fixed in the shared parts: the general hypotheses H1–H3 clashed with part hypotheses such as H1.1 (renamed G1–G3), two different reports were both cited as «OECD, 2025» (now 2025a and 2025b), and the paper's title still promised «global trends».
 - Several source websites block automated access, so the AI could not read their dates; those entries say «n.d.» until the author adds the date. Two titles from thepage.ua were translated from the page address because the page itself could not be opened.
 - On the slides, the first phone screenshots were cut off inside the frame and two quiz cards were captured mid-animation; both were re-captured.
-- Noticed while writing this log: in the unified paper the AI removed the phrase «built on ess_participation.R from Part 4» from Part 1, assuming that Part 4 had no such script. The script did exist: the AI wrote it in Chat A for the October version of Part 4.
+- Noticed while writing this log: in the unified paper the AI removed the phrase «built on ess_participation.R from Part 4» from Part 1, assuming that Part 4 had no such script. The script did exist: the AI wrote it in Chat A for the October version of Part 4. The sentence was restored in the paper.
 
 ## 4. One claim I checked
 
