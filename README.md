@@ -48,7 +48,7 @@ index.html                  the Wrapped story: 13 cards, two of them quizzes
 brief.html                  the research brief with interactive charts and data tables
 data/ess_part4.json         ESS figures used in Part 4 (Ukraine and the 10-country mean, rounds 6, 10 and 11)
 data/part3_google_trends.*  Google Trends series behind Part 3 (Ukraine vs Poland, 2019–2025), with a note on terms
-AI-use log Part 1–3 *.md    AI-use logs of the authors, as the course requires
+AI-use log Part 1–4 *.md    AI-use logs of the authors, as the course requires
 assets/                     images for this README
 ```
 
